@@ -1,6 +1,6 @@
 ---
 name: wu-mode
-description: Wu 的工程工作方式。明确调用时，Agent 按任务选择做法，自主推进，把结果和需要判断的取舍交给用户。
+description: 用户明确调用 $wu-mode、/wu-mode 或要求按 Wu 的工作方式做事时使用。按任务选择流程，自主推进，交付实际结果和待用户决定的取舍。
 disable-model-invocation: true
 ---
 
@@ -12,6 +12,7 @@ disable-model-invocation: true
 
 - 开始一项工程改动 → 一句话说清目标和最小改动。技术分歧若能通过一次小实验解决，走[原型](playbooks/prototype.md)。
 - 写代码 → 先确定数据形状、谁负责写入、谁负责读取。结果要在用户实际使用的入口上判断；某个入口没有运行，就明确说明。
+- 委派独立验收时，给验收代理原始需求、代表样本、候选产物和必要的只读权限。由验收代理逐项记录预期、实际结果、证据位置和是否通过。主代理负责修复和最终验收。
 - 报性能数字 → 说明基线、负载、波动和实际完成的工作量。长任务 → 将影响下一步的决定记入项目已有记录。查 PR → 按[跟进 PR](playbooks/babysit.md)区分一次查询和持续跟进。
 - 存在两种会导致不同交付的理解 → 用 `$in-your-own-words` 复述用户的目标，指出两种理解会怎样改变结果。用户要推敲任务要求 → `$sharpen`；要深入讨论取舍 → `$grilling`。
 - 用户想知道“我在做的东西，专业上怎么说”时，用 `$reframe` 从项目材料和用户原话中找出对应术语，借鉴相邻领域的用法，重写用户的描述。
@@ -56,6 +57,7 @@ disable-model-invocation: true
 | 整理目录与文档 | `$project-maintenance` |
 | 配置新项目或迁移旧项目到多端 | `$cloud-setup`：逐个子项目交代在哪里运行、哪些必须本地配、共用什么、还有什么没解决 |
 | 清理旧产物和缓存；或清理 worktree | 目录用 `$workspace-cleanup`，涉及 worktree 时先走 [worktree 清理](playbooks/worktree-cleanup.md) |
+| 复盘线程中的重复错误并改进工作流程 | `$retro`，按[判断原则](references/principles.md#meta)验证改进 |
 | 根据反复出现的工作习惯更新本 mode | `$automate-me`：区分长期偏好和本次例外 |
 
 没有完全匹配的流程时，按实际目标选相邻步骤，明确停止条件。
