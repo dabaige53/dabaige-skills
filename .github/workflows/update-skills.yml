@@ -1,0 +1,51 @@
+name: Update upstream skills
+
+on:
+  schedule:
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-upstream-skills
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out main
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+      - name: Set up uv
+        uses: astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d
+        with:
+          version: '0.11.14'
+          python-version: '3.12'
+      - name: Install dependencies
+        run: uv sync --locked
+      - name: Update skills
+        id: update
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          status=0
+          uv run --no-sync python scripts/update_upstream_skills.py --apply --timeout 60 --report "$RUNNER_TEMP/skills-update-report.json" || status=$?
+          echo "status=$status" >> "$GITHUB_OUTPUT"
+          cat "$RUNNER_TEMP/skills-update-report.json"
+      - name: Commit updated skills
+        run: |
+          git add -A -- skills skills-update-lock.json
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Update upstream skills'
+            git push origin HEAD:main
+          fi
+      - name: Report update failures
+        if: steps.update.outputs.status != '0'
+        run: exit 1
