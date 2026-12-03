@@ -34,7 +34,7 @@ ln -s "$PWD/dabaige-skills/skills/workflow/project-maintenance" ~/.claude/skills
 | [think-hard](skills/workflow/think-hard) | Use $think-hard for independent reasoning and alternative solutions. |
 | [todoist-task-writing](skills/workflow/todoist-task-writing) | 规范 Todoist 个人待办及 AI 自动化异常的创建、更新、去重、简洁描述、复杂子任务、人工决策与回读。 |
 
-## 收录的第三方 Skills（82）
+## 收录的第三方 Skills（83）
 
 保留上游许可证，部分有本地修改，详见 [第三方声明](THIRD_PARTY_NOTICES.md)。
 
@@ -56,6 +56,7 @@ ln -s "$PWD/dabaige-skills/skills/workflow/project-maintenance" ~/.claude/skills
 | [correct](skills/development/correct) | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/correct) | MIT |
 | [domain-modeling](skills/development/domain-modeling) | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/domain-modeling) | MIT |
 | [no-comments](skills/development/no-comments) | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/no-comments) | MIT |
+| [playwright-interactive](skills/development/playwright-interactive) | [openai/skills](https://github.com/openai/skills/tree/main/skills/.curated/playwright-interactive) | Apache-2.0 |
 | [retro](skills/development/retro) | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/retro) | MIT |
 | [tdd](skills/development/tdd) | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/tdd) | MIT |
 | [architect](skills/pstack/architect) | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/architect) | MIT |

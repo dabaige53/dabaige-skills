@@ -20,6 +20,7 @@
 | correct | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/correct) | MIT | 仅附加 agents/openai.yaml |
 | domain-modeling | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/domain-modeling) | MIT | 调整 description |
 | no-comments | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/no-comments) | MIT | 已修改 |
+| playwright-interactive | [openai/skills](https://github.com/openai/skills/tree/main/skills/.curated/playwright-interactive) | Apache-2.0 | 已修改 |
 | retro | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/retro) | MIT | 仅附加 agents/openai.yaml |
 | tdd | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/tdd) | MIT | 仅附加 agents/openai.yaml |
 | architect | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/architect) | MIT | 仅附加 agents/openai.yaml |
