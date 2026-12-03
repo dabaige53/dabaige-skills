@@ -1,0 +1,37 @@
+---
+name: ego-browser
+description: Open and operate websites with Ego Browser. Run this workflow only when the user explicitly invokes ego-browser.
+disable-model-invocation: true
+metadata:
+  version: "2.2.1"
+  date: "2026-10-16"
+  bootstrap: "true"
+---
+
+# ego-browser
+
+When the user explicitly invokes this skill, run:
+
+```bash
+ego-browser skill
+```
+
+and follow its output. It prints the usage guide that matches the installed
+ego lite version. Run it again after `ego-browser upgrade`, or when any output
+says to.
+
+The guide ends with a line starting `[ego-browser:skill] end of guide`. If that
+line is missing, the output was truncated: save it to a file and read the file
+in parts, for example `ego-browser skill > "$TMPDIR/ego-browser-skill.md"`, or
+`ego-browser skill > "$env:TEMP\ego-browser-skill.md"` in PowerShell.
+
+## References
+
+- [Install or upgrade ego lite](references/install.md) — read when
+  `ego-browser` is not found, or `skill` is an unknown command. It links to
+  the steps for your operating system:
+  [macOS](references/install-macos.md) or
+  [Windows](references/install-windows.md).
+- [Clearing cookies, cache, and storage](references/clearing-state.md) — read
+  before clearing any cookie, cache, or storage; some clears reach the whole
+  browser profile.

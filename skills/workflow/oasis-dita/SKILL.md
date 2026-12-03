@@ -1,5 +1,6 @@
 ---
 name: oasis-dita
+disable-model-invocation: true
 description: 按 OASIS DITA 风格输出
 ---
 

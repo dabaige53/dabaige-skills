@@ -1,5 +1,5 @@
 ---
-disable-model-invocation: false
+disable-model-invocation: true
 name: agent-reach
 description: >
   只读读取各平台内容：搜索、读帖、看评论、取字幕、查行情和职位。

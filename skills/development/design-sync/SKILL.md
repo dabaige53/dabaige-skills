@@ -1,5 +1,6 @@
 ---
 name: design-sync
+disable-model-invocation: true
 description: 在界面或交互改动后同步受影响的实现、设计画板、示例与手册；用户要求核对设计与实现一致性、同步设计资料或补齐设计交付时使用。
 ---
 

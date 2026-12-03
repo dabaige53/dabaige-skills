@@ -1,5 +1,6 @@
 ---
 name: linear-task-submission
+disable-model-invocation: true
 description: Manage Linear issues and projects. Use when drafting, creating, editing, or reviewing Linear issues, including Simplified Chinese issue descriptions and agent execution context.
 ---
 

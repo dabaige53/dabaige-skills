@@ -34,7 +34,7 @@ ln -s "$PWD/dabaige-skills/skills/workflow/project-maintenance" ~/.claude/skills
 | [think-hard](skills/workflow/think-hard) | Use $think-hard for independent reasoning and alternative solutions. |
 | [todoist-task-writing](skills/workflow/todoist-task-writing) | 规范 Todoist 个人待办及 AI 自动化异常的创建、更新、去重、简洁描述、复杂子任务、人工决策与回读。 |
 
-## 收录的第三方 Skills（85）
+## 收录的第三方 Skills（86）
 
 保留上游许可证，部分有本地修改，详见 [第三方声明](THIRD_PARTY_NOTICES.md)。
 
@@ -77,6 +77,7 @@ ln -s "$PWD/dabaige-skills/skills/workflow/project-maintenance" ~/.claude/skills
 | [how](skills/research/how) | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/how) | MIT |
 | [research](skills/research/research) | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/research) | MIT |
 | [why](skills/research/why) | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/why) | MIT |
+| [ego-browser](skills/tools/ego-browser) | [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite/tree/main/skills/ego-browser) | MIT |
 | [engram-memory](skills/tools/engram-memory) | [Gentleman-Programming/engram](https://github.com/Gentleman-Programming/engram/tree/main/plugin/codex/skills/memory) | MIT |
 | [hatch-pet](skills/tools/hatch-pet) | [openai/skills](https://github.com/openai/skills/tree/main/skills/.curated/hatch-pet) | Apache-2.0 |
 | [i-have-adhd](skills/tools/i-have-adhd) | [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd/tree/main/skills/i-have-adhd) | MIT |
