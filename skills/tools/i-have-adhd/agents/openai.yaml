@@ -1,6 +1,6 @@
 interface:
   display_name: "I Have ADHD"
-  short_description: "Action-first output for ADHD readers"
+  short_description: "以行动优先的结构组织易于阅读的回复"
   default_prompt: "Use $i-have-adhd to make this response action-first and easy to execute."
 
 policy:

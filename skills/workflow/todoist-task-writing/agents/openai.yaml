@@ -1,6 +1,6 @@
 interface:
   display_name: "Todoist Task Writing"
-  short_description: "将个人待处理事项创建或更新到 Todoist，统一任务去向和写法。"
+  short_description: "创建、整理和更新 Todoist 个人待办"
   default_prompt: "使用 $todoist-task-writing，将个人待处理事项创建或更新到 Todoist。"
 
 policy:

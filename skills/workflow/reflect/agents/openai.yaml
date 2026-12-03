@@ -1,4 +1,5 @@
 interface:
+  short_description: "从当前对话中提炼经验并改进现有技能"
   display_name: "reflect"
 policy:
   allow_implicit_invocation: false

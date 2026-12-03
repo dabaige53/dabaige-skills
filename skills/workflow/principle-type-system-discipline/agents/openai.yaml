@@ -1,4 +1,5 @@
 interface:
+  short_description: "用类型约束表达有效状态和接口条件"
   display_name: "principle-type-system-discipline"
 policy:
   allow_implicit_invocation: false

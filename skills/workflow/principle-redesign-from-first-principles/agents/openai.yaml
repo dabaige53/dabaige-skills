@@ -1,4 +1,5 @@
 interface:
+  short_description: "从基本需求出发重新设计实现方案"
   display_name: "principle-redesign-from-first-principles"
 policy:
   allow_implicit_invocation: false

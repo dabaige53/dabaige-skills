@@ -1,6 +1,6 @@
 interface:
   display_name: Impeccable
-  short_description: Use when the user wants to design, redesign, shape, critique, audit, polish, simplify,...
+  short_description: "设计、审查并打磨用户界面和交互体验"
   default_prompt: Use Impeccable to redesign, critique, audit, or polish this frontend.
 
 policy:

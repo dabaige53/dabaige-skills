@@ -1,4 +1,5 @@
 interface:
+  short_description: "对可逆工作自主推进并减少不必要的等待"
   display_name: "principle-never-block-on-the-human"
 policy:
   allow_implicit_invocation: false

@@ -1,2 +1,4 @@
+interface:
+  short_description: "制作产品界面静态图或演示动画"
 policy:
   allow_implicit_invocation: false

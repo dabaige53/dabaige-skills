@@ -1,4 +1,5 @@
 interface:
+  short_description: "为重复性或复杂任务构建合适的执行工具"
   display_name: "principle-build-the-lever"
 policy:
   allow_implicit_invocation: false

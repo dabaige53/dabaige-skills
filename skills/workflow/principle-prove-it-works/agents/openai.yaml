@@ -1,4 +1,5 @@
 interface:
+  short_description: "在交付前验证实际产物和功能结果"
   display_name: "principle-prove-it-works"
 policy:
   allow_implicit_invocation: false

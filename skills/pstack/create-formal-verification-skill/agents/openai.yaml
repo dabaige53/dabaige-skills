@@ -1,3 +1,5 @@
+interface:
+  short_description: "为项目高风险代码创建形式化验证技能"
 # Written by mirror-assets/codex-policy.py from disable-model-invocation in SKILL.md. Do not edit.
 policy:
   allow_implicit_invocation: false

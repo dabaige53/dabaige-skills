@@ -1,2 +1,4 @@
+interface:
+  short_description: "按 Vercel 实践优化 React 和 Next.js 性能"
 policy:
   allow_implicit_invocation: false

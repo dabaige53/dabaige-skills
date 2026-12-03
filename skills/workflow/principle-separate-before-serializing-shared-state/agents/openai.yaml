@@ -1,4 +1,5 @@
 interface:
+  short_description: "先隔离共享状态再处理并发写入"
   display_name: "principle-separate-before-serializing-shared-state"
 policy:
   allow_implicit_invocation: false

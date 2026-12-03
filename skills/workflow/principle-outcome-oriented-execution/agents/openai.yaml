@@ -1,4 +1,5 @@
 interface:
+  short_description: "围绕目标结果执行分阶段迁移和改造"
   display_name: "principle-outcome-oriented-execution"
 policy:
   allow_implicit_invocation: false

@@ -1,7 +1,7 @@
 interface:
   display_name: "Research"
-  short_description: "研究一手资料并保存带引用的发现"
+  short_description: "研究一手资料并在仓库保存带引用的结果"
   default_prompt: "使用 $research，研究一手资料并保存带引用的发现。"
 
 policy:
-  allow_implicit_invocation: false
+  allow_implicit_invocation: true

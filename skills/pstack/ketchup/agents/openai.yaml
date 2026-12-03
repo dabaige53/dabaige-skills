@@ -1,3 +1,5 @@
+interface:
+  short_description: "简明回顾当前对话中的进展和待决事项"
 # Written by mirror-assets/codex-policy.py from disable-model-invocation in SKILL.md. Do not edit.
 policy:
   allow_implicit_invocation: false

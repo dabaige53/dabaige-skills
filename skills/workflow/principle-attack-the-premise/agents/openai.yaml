@@ -1,4 +1,5 @@
 interface:
+  short_description: "重复失败时检验共同前提并寻找原因"
   display_name: "principle-attack-the-premise"
 policy:
   allow_implicit_invocation: false

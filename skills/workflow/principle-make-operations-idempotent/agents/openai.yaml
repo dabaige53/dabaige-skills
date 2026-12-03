@@ -1,4 +1,5 @@
 interface:
+  short_description: "设计可安全重试且结果一致的操作"
   display_name: "principle-make-operations-idempotent"
 policy:
   allow_implicit_invocation: false

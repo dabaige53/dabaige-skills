@@ -288,7 +288,9 @@ def preserve_overlays(current: Path, candidate: Path, item: dict[str, Any]) -> N
     skill = candidate / "SKILL.md"
     if not skill.is_file():
         raise UpdateError("upstream skill has no SKILL.md")
-    data = restore_description(skill.read_bytes(), description)
+    data = skill.read_bytes()
+    if not item.get("follow_upstream_description", False):
+        data = restore_description(data, description)
     auto_allowed = not original.get("disable-model-invocation", False)
     candidate_frontmatter, _, _ = split_frontmatter(data)
     if candidate_frontmatter.get("disable-model-invocation", False) != (not auto_allowed):

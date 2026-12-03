@@ -1,4 +1,5 @@
 interface:
+  short_description: "减少代码层级和隐藏状态以降低阅读负担"
   display_name: "principle-minimize-reader-load"
 policy:
   allow_implicit_invocation: false

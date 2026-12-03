@@ -1,4 +1,5 @@
 interface:
+  short_description: "通过可观察结果测试功能行为"
   display_name: "principle-test-behavior-not-implementation"
 policy:
   allow_implicit_invocation: false

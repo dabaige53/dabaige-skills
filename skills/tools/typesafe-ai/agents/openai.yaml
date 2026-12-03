@@ -1,2 +1,4 @@
+interface:
+  short_description: "使用 TypeSafe 构建可组合的 AI 软件能力"
 policy:
   allow_implicit_invocation: false

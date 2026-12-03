@@ -1,6 +1,6 @@
 interface:
   display_name: "teach"
-  short_description: "结合 how 和 why，用易懂的语言讲清现有功能如何工作、为何这样设计"
+  short_description: "用易懂的语言解释功能如何工作及设计原因"
   default_prompt: "使用 $teach，讲清这项功能如何工作、为何这样设计。"
 policy:
   allow_implicit_invocation: false

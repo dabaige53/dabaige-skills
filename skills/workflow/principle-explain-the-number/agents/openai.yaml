@@ -1,4 +1,5 @@
 interface:
+  short_description: "说明测量数据的来源、含义和判断依据"
   display_name: "principle-explain-the-number"
 policy:
   allow_implicit_invocation: false

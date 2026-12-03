@@ -1,3 +1,5 @@
+interface:
+  short_description: "为复杂任务设计分阶段执行和验证方案"
 # Written by mirror-assets/codex-policy.py from disable-model-invocation in SKILL.md. Do not edit.
 policy:
   allow_implicit_invocation: false

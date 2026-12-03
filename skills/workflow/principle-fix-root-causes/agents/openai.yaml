@@ -1,4 +1,5 @@
 interface:
+  short_description: "追查并修复问题的根本原因"
   display_name: "principle-fix-root-causes"
 policy:
   allow_implicit_invocation: false

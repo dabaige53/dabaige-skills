@@ -1,4 +1,5 @@
 interface:
+  short_description: "在系统边界集中处理输入校验和错误"
   display_name: "principle-boundary-discipline"
 policy:
   allow_implicit_invocation: false

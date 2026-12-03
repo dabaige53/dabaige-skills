@@ -1,4 +1,5 @@
 interface:
+  short_description: "使用领域模型表达状态和业务规则"
   display_name: "principle-model-the-domain"
 policy:
   allow_implicit_invocation: false

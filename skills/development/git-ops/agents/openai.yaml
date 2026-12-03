@@ -1,2 +1,4 @@
+interface:
+  short_description: "整理 Git 分支并提交或同步仓库"
 policy:
   allow_implicit_invocation: false

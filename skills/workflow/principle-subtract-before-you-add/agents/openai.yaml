@@ -1,4 +1,5 @@
 interface:
+  short_description: "新增功能前清理冗余代码和无效依赖"
   display_name: "principle-subtract-before-you-add"
 policy:
   allow_implicit_invocation: false

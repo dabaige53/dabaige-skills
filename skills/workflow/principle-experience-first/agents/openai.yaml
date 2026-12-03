@@ -1,4 +1,5 @@
 interface:
+  short_description: "根据用户体验确定产品和功能取舍"
   display_name: "principle-experience-first"
 policy:
   allow_implicit_invocation: false

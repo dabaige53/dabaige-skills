@@ -1,2 +1,4 @@
+interface:
+  short_description: "配置 pstack 各角色使用的模型和推理强度"
 policy:
   allow_implicit_invocation: false

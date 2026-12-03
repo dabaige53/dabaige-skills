@@ -1,2 +1,4 @@
+interface:
+  short_description: "创建可交互的架构图和系统流程图"
 policy:
   allow_implicit_invocation: false

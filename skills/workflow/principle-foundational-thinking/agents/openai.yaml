@@ -1,4 +1,5 @@
 interface:
+  short_description: "先确定核心类型、结构和实现顺序"
   display_name: "principle-foundational-thinking"
 policy:
   allow_implicit_invocation: false

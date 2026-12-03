@@ -1,6 +1,6 @@
 interface:
   display_name: "Agent Reach"
-  short_description: "跨平台搜索、网页阅读与社交内容获取的互联网能力路由"
+  short_description: "搜索和读取网页、社交平台及其他公开内容"
   default_prompt: "使用 $agent-reach 从合适的互联网渠道检索并读取相关内容。"
 
 policy:

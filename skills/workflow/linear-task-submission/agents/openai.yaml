@@ -1,6 +1,6 @@
 interface:
   display_name: "Linear Task Submission"
-  short_description: "管理 Linear 项目与任务"
+  short_description: "创建、更新和审查 Linear 项目与任务"
   default_prompt: "使用 $linear-task-submission，管理 Linear 项目与任务。"
 policy:
   allow_implicit_invocation: false

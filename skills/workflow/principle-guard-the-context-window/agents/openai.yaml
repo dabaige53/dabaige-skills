@@ -1,4 +1,5 @@
 interface:
+  short_description: "控制上下文用量并整理必要的信息"
   display_name: "principle-guard-the-context-window"
 policy:
   allow_implicit_invocation: false

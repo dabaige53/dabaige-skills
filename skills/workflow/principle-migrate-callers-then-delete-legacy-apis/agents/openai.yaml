@@ -1,4 +1,5 @@
 interface:
+  short_description: "迁移调用方并移除不再使用的旧接口"
   display_name: "principle-migrate-callers-then-delete-legacy-apis"
 policy:
   allow_implicit_invocation: false

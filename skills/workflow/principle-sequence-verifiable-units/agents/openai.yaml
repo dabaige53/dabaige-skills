@@ -1,4 +1,5 @@
 interface:
+  short_description: "将多步骤工作拆分成可验证的单元"
   display_name: "principle-sequence-verifiable-units"
 policy:
   allow_implicit_invocation: false

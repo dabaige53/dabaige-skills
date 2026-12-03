@@ -1,4 +1,5 @@
 interface:
+  short_description: "通过删除冗余设计简化重构工作"
   display_name: "principle-laziness-protocol"
 policy:
   allow_implicit_invocation: false

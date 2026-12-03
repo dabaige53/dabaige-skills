@@ -1,4 +1,5 @@
 interface:
+  short_description: "比较不同设计方案后选择合适的实现"
   display_name: "principle-exhaust-the-design-space"
 policy:
   allow_implicit_invocation: false

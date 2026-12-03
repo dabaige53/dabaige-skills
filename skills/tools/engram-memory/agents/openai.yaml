@@ -1,2 +1,4 @@
+interface:
+  short_description: "保存和检索值得长期保留的工作记忆"
 policy:
   allow_implicit_invocation: false

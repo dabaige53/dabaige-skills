@@ -6,6 +6,20 @@ import update_upstream_skills as updater
 
 
 class PublicSkillUpdateTests(unittest.TestCase):
+    # @wu-test type=behavior | scope=preserve_overlays | protects=上游更新后仍保留旧描述而偏离已选择的上游描述
+    def test_update_can_follow_upstream_description(self):
+        with tempfile.TemporaryDirectory() as directory:
+            current = Path(directory) / "current"
+            candidate = Path(directory) / "candidate"
+            current.mkdir()
+            candidate.mkdir()
+            (current / "SKILL.md").write_text("---\nname: sample\ndescription: Old\n---\nOld body\n")
+            (candidate / "SKILL.md").write_text("---\nname: sample\ndescription: New\n---\nNew body\n")
+            updater.preserve_overlays(current, candidate, {"mode": "github_yaml", "follow_upstream_description": True})
+            front, _, body = updater.split_frontmatter((candidate / "SKILL.md").read_bytes())
+            self.assertEqual(front["description"], "New")
+            self.assertEqual(body, b"New body\n")
+
     # @wu-test type=behavior | scope=preserve_overlays | protects=上游更新覆盖用户描述、调用策略和许可证
     def test_update_preserves_local_metadata_and_license(self):
         with tempfile.TemporaryDirectory() as directory:

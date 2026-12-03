@@ -1,2 +1,4 @@
+interface:
+  short_description: "查找并安装适合当前任务的技能"
 policy:
   allow_implicit_invocation: false

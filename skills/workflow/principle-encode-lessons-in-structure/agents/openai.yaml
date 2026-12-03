@@ -1,4 +1,5 @@
 interface:
+  short_description: "将反复出现的经验落实到代码或规则中"
   display_name: "principle-encode-lessons-in-structure"
 policy:
   allow_implicit_invocation: false
