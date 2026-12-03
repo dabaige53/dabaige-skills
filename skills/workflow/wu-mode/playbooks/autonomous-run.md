@@ -1,10 +1,13 @@
 ### Autonomous run
 
-**You own the exit condition.** 适用于用户要求持续推进一项已有边界的工作。
+**You own the exit condition. Define done, then drive to it without stopping.**
 
-1. 把“完成”写成可判断的结果。记录范围、允许的操作和真正需要用户决定的事项；已有共享任务记录就沿用。
-2. 每轮处理最能推进目标的一步，记下结果和下一步。等待外部结果时优先用事件或当前任务中的有界等待，不另建常驻自动任务。
-3. 结果不变时换有证据支持的做法。碰到无关问题记录后继续；同一阻断没有新线索时报告原因，不反复重试。
-4. 满足完成条件或收到停止指令时结束。需要用户决定时，说明要决定什么、它影响哪一步，再按[自主推进原则](../references/principles.md#core)继续其余工作。剩余步骤都依赖该决定时再等待。
+1. State the exit condition as a checkable predicate before the first iteration (tests green, repro fixed, all N PRs merged, pixel-diff zero).
+2. Pick the wake mechanism using your harness's `/loop` command (built into Cursor and Claude Code, not a pstack skill. Without one, see **Harness** in SKILL.md). An event to watch (CI, a merge, a ref advancing) gets a watcher subagent that wakes you on the event, with a long time-based heartbeat as fallback. No event gets a fixed-interval heartbeat sized to when the result is worth re-checking. Pick each subagent's reasoning level for the job, per the Subagents section.
+3. Each iteration makes the smallest change the evidence justifies, verifies it against the predicate, commits if it advanced, discards changes that didn't help. Belt-and-suspenders that "might help" gets reverted, not left to ride.
+   Sequence the work via the **sequence-verifiable-units** principle skill, verifying each unit before the next instead of batching checks at the end.
+4. Mid-run discoveries that support the goal are yours. Address broken skills, related bugs, flaky verifiers, review noise, tooling failures, orphaned follow-ups, and fixable drift yourself via poteto-mode. Put out-of-band fixes in their own PR. Do not park reversible work for the human or use `AskQuestion`. Surface only irreversible actions, genuine product or preference calls no experiment can settle, or a real dead end. Keep the predicate as the main drive, and return to it after each side fix.
+5. Checkpoint every iteration via the **show-me-your-work** skill, a row for what changed and whether the predicate moved.
+6. Stop when the predicate is met. A plateau is not a stop, so keep going and pivot your approach to push past it. Surface a genuine dead end rather than spinning, and never relax the predicate to declare victory.
 
-**Reply:** 完成条件、已达到哪一步、未解决项。
+**Reply:** the exit condition, iterations run, what landed, what was discarded, final predicate state.

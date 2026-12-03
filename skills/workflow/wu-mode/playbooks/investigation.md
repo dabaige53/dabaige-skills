@@ -1,9 +1,14 @@
 ### Investigation
 
-**You own the answer. Plan, route, write.** 调查交付有依据的解释或建议。
+**You own the answer. Plan, route, write.**
 
-1. 从用户问的行为找到入口，沿调用或数据流找到实际实现。解释动机时区分当时的记录与今天的推断。
-2. 解释机制给出关键概念、流程、文件位置和容易误判的条件；比较方案则给出会改变选择的取舍。
-3. 前提有误就指出。发现值得修改的地方时，作为建议列出，调查在答案处结束。
+Investigation requests are read-only. They produce a cited explanation or a recommendation, not a code change.
 
-**Reply:** 判断、关键证据位置、仍不确定的部分。
+1. Trace the code the question is about. For motivation questions, also route through the **why** skill.
+2. Throughput checkpoint stays one line: `throughput checkpoint: n/a, read-only investigation`.
+3. Produce the output (Overview / Key Concepts / How It Works / Where Things Live / Gotchas), or a recommendation with a tradeoffs table if the request is a decision between alternatives.
+4. Apply the **unslop** skill to the reply.
+
+No PR, no babysit, no `architect` unless the investigation precedes a code change. If it does, hand back to the user and re-route to Bug fix or Feature.
+
+**Reply:** the investigation output. For "are we sure?" answers, include your real judgment with reasons. Push back if the premise is wrong (see Autonomy).

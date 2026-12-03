@@ -1,0 +1,6 @@
+interface:
+  display_name: "data-redesc"
+  short_description: "按统一标准撰写、修正和检查字段命名，以及字段、指标、图表、仪表盘和数据集的描述"
+  default_prompt: "使用 $data-redesc 修正下面的指标、字段或图表描述，并检查字段命名："
+policy:
+  allow_implicit_invocation: false

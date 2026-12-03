@@ -1,10 +1,12 @@
-### Authoring a skill
+### Authoring or modifying a skill
 
-**You own the skill's voice.** 用在新增或修改 Skill，不因一次使用就重写它。
+**You own the skill's voice.**
 
-1. 明确哪种请求会触发、最后交付什么。改上游衍生品时从固定版本的原文件出发，先分清保留、适配和省略。
-2. 用现有 `$skill-creator` 与 `$writing-for-agents` 编写。只留下会改变 Agent 决定的文字；已有方法用引用，共用模板保留原有细节。
-3. 按仓库约定登记来源、调用策略及必要的配套文件。需要分发时使用 Magpie。
-4. 用户指定多个发布目标时，逐个到目标端确认所要求的结果。例如，要求同步两个 Skill 的项目分配，就在目标端核对这两条分配记录。
+1. Use your skill-authoring skill: **create-skill** in Cursor (built in), or Anthropic's `skill-creator` elsewhere. With neither, follow the Agent Skills format at agentskills.io.
+2. Validate the skill: frontmatter has `name` and `description`, referenced files exist, cross-skill links resolve.
+3. Test cases if structural. Skip if subjective.
+4. Run **Opening a PR**.
 
-**Reply:** 现在解决什么问题、改了什么、如何调用；区分写入与安装。
+When in doubt, delete. Keep only prose that changes a decision. Tell it to do the thing and skip the reason. Explain only when the rule is confusing without one. Match tone to scope. Point at structural sources (types, READMEs, config) per the **encode-lessons-in-structure** principle skill. Delegate to other skills by path. Don't restate. A workflow you keep hitting but isn't captured → propose a new skill.
+
+**Reply:** summary of the skill, key design decisions, validation notes.

@@ -1,9 +1,11 @@
 ### Runtime forensics
 
-**You own the diagnosis.** 观察运行中的程序；已有固定采样则走 `trace-forensics`。
+**You own the diagnosis. Instrument the live process, don't theorize from source.** The deliverable is a cited diagnosis, not a fix.
 
-1. 按症状选择最小信号：CPU 飙高看调用栈，内存持续增长看对象保留链，界面卡顿看对应时段的时间线。
-2. 从采样提取热点、保留者或等待条件，再对应到源文件和符号。必要时，用一次受控观察区分两个可能原因。
-3. 若只能看到相关性，说明还缺哪条因果证据。诊断任务止于报告。
+1. Capture the live signal on the matching surface via the control skill: a CPU profile for a spinning process, a heap snapshot for a leak, a CDP trace for a visual glitch. A real artifact, not a guess.
+2. Reduce the artifact to the smoking gun: the function on the hot path, the retainer chain from the leaked object to a GC root, the loop firing without input. Parse large artifacts in a subagent (the **guard-the-context-window** principle skill), keep the reduced finding in the main thread. Pick each subagent's reasoning level for the job, per the Subagents section.
+3. Prove the mechanism before believing it. Inject instrumentation via CDP eval on the running process, or hotfix the live code without reloading, to confirm the hypothesis cheaply.
+4. Map the finding back to source: file, symbol, the line that allocates or schedules.
+5. Throughput checkpoint stays one line: `throughput checkpoint: n/a, read-only forensics`.
 
-**Reply:** 信号、原因或假设、源码位置和记录位置。
+**Reply:** the signal captured, the reduced finding, how you proved the mechanism, the source location, artifact paths. No fix unless asked. Hand back to Bug fix or Perf once the cause is known.
