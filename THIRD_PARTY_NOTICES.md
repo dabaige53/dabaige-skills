@@ -22,6 +22,18 @@
 | no-comments | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/no-comments) | MIT | 已修改 |
 | retro | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/retro) | MIT | 仅附加 agents/openai.yaml |
 | tdd | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/tdd) | MIT | 仅附加 agents/openai.yaml |
+| architect | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/architect) | MIT | 仅附加 agents/openai.yaml |
+| arena | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/arena) | MIT | 仅附加 agents/openai.yaml |
+| create-formal-verification-skill | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/create-formal-verification-skill) | MIT | 已修改 |
+| interrogate | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/interrogate) | MIT | 仅附加 agents/openai.yaml |
+| ketchup | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/ketchup) | MIT | 已修改 |
+| ketchup-video | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/ketchup-video) | MIT | 仅附加 agents/openai.yaml |
+| maintain-formal-verification-skill | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/maintain-formal-verification-skill) | MIT | 仅附加 agents/openai.yaml |
+| make-bot-ui | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/make-bot-ui) | MIT | 仅附加 agents/openai.yaml |
+| poteto-help | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/poteto-help) | MIT | 已修改 |
+| setup-pstack | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/setup-pstack) | MIT | 仅附加 agents/openai.yaml |
+| swarm | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/swarm) | MIT | 仅附加 agents/openai.yaml |
+| typescript-best-practices | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/typescript-best-practices) | MIT | 仅附加 agents/openai.yaml |
 | Search | [exa-labs/exa-mcp-server](https://github.com/exa-labs/exa-mcp-server/tree/main/skills/search) | MIT | 已修改 |
 | agent-reach | [Panniantong/agent-reach](https://github.com/Panniantong/agent-reach/tree/main/agent_reach/skill) | MIT | 已修改 |
 | find-docs | [upstash/context7](https://github.com/upstash/context7/tree/master/skills/find-docs) | MIT | 调整 description |

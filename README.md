@@ -34,7 +34,7 @@ ln -s "$PWD/dabaige-skills/skills/workflow/project-maintenance" ~/.claude/skills
 | [think-hard](skills/workflow/think-hard) | Use $think-hard for independent reasoning and alternative solutions. |
 | [todoist-task-writing](skills/workflow/todoist-task-writing) | 规范 Todoist 个人待办及 AI 自动化异常的创建、更新、去重、简洁描述、复杂子任务、人工决策与回读。 |
 
-## 收录的第三方 Skills（72）
+## 收录的第三方 Skills（84）
 
 保留上游许可证，部分有本地修改，详见 [第三方声明](THIRD_PARTY_NOTICES.md)。
 
@@ -58,6 +58,18 @@ ln -s "$PWD/dabaige-skills/skills/workflow/project-maintenance" ~/.claude/skills
 | [no-comments](skills/development/no-comments) | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/no-comments) | MIT |
 | [retro](skills/development/retro) | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/retro) | MIT |
 | [tdd](skills/development/tdd) | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/tdd) | MIT |
+| [architect](skills/pstack/architect) | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/architect) | MIT |
+| [arena](skills/pstack/arena) | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/arena) | MIT |
+| [create-formal-verification-skill](skills/pstack/create-formal-verification-skill) | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/create-formal-verification-skill) | MIT |
+| [interrogate](skills/pstack/interrogate) | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/interrogate) | MIT |
+| [ketchup](skills/pstack/ketchup) | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/ketchup) | MIT |
+| [ketchup-video](skills/pstack/ketchup-video) | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/ketchup-video) | MIT |
+| [maintain-formal-verification-skill](skills/pstack/maintain-formal-verification-skill) | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/maintain-formal-verification-skill) | MIT |
+| [make-bot-ui](skills/pstack/make-bot-ui) | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/make-bot-ui) | MIT |
+| [poteto-help](skills/pstack/poteto-help) | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/poteto-help) | MIT |
+| [setup-pstack](skills/pstack/setup-pstack) | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/setup-pstack) | MIT |
+| [swarm](skills/pstack/swarm) | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/swarm) | MIT |
+| [typescript-best-practices](skills/pstack/typescript-best-practices) | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/typescript-best-practices) | MIT |
 | [Search](skills/research/Search) | [exa-labs/exa-mcp-server](https://github.com/exa-labs/exa-mcp-server/tree/main/skills/search) | MIT |
 | [agent-reach](skills/research/agent-reach) | [Panniantong/agent-reach](https://github.com/Panniantong/agent-reach/tree/main/agent_reach/skill) | MIT |
 | [find-docs](skills/research/find-docs) | [upstash/context7](https://github.com/upstash/context7/tree/master/skills/find-docs) | MIT |
