@@ -29,8 +29,6 @@
 | ketchup | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/ketchup) | MIT | 已修改 |
 | ketchup-video | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/ketchup-video) | MIT | 仅附加 agents/openai.yaml |
 | maintain-formal-verification-skill | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/maintain-formal-verification-skill) | MIT | 仅附加 agents/openai.yaml |
-| make-bot-ui | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/make-bot-ui) | MIT | 仅附加 agents/openai.yaml |
-| poteto-help | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/poteto-help) | MIT | 已修改 |
 | setup-pstack | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/setup-pstack) | MIT | 仅附加 agents/openai.yaml |
 | swarm | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/swarm) | MIT | 仅附加 agents/openai.yaml |
 | typescript-best-practices | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/typescript-best-practices) | MIT | 仅附加 agents/openai.yaml |

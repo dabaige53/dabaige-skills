@@ -34,7 +34,7 @@ ln -s "$PWD/dabaige-skills/skills/workflow/project-maintenance" ~/.claude/skills
 | [think-hard](skills/workflow/think-hard) | Use $think-hard for independent reasoning and alternative solutions. |
 | [todoist-task-writing](skills/workflow/todoist-task-writing) | 规范 Todoist 个人待办及 AI 自动化异常的创建、更新、去重、简洁描述、复杂子任务、人工决策与回读。 |
 
-## 收录的第三方 Skills（84）
+## 收录的第三方 Skills（82）
 
 保留上游许可证，部分有本地修改，详见 [第三方声明](THIRD_PARTY_NOTICES.md)。
 
@@ -65,8 +65,6 @@ ln -s "$PWD/dabaige-skills/skills/workflow/project-maintenance" ~/.claude/skills
 | [ketchup](skills/pstack/ketchup) | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/ketchup) | MIT |
 | [ketchup-video](skills/pstack/ketchup-video) | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/ketchup-video) | MIT |
 | [maintain-formal-verification-skill](skills/pstack/maintain-formal-verification-skill) | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/maintain-formal-verification-skill) | MIT |
-| [make-bot-ui](skills/pstack/make-bot-ui) | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/make-bot-ui) | MIT |
-| [poteto-help](skills/pstack/poteto-help) | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/poteto-help) | MIT |
 | [setup-pstack](skills/pstack/setup-pstack) | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/setup-pstack) | MIT |
 | [swarm](skills/pstack/swarm) | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/swarm) | MIT |
 | [typescript-best-practices](skills/pstack/typescript-best-practices) | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/typescript-best-practices) | MIT |
