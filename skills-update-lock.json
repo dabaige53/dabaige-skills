@@ -164,12 +164,12 @@
       "baseline": {
         "files": {
           "LICENSE": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
-          "SKILL.md": "1f629e18ab899412683bc6a1c4efb4339999e27c2fdac328f26ee10a8c031d33",
-          "agents/openai.yaml": "a14f97206ea0af9c9a659ec5d895e89d6f21aab6b820e88d1832dc2b981e183a"
+          "SKILL.md": "bbfc751f6d19359d783f49a63c44dd51c1677e7f8c83dfac66c15df384c67be4",
+          "agents/openai.yaml": "83f7497cc43cc80f64bacf1e19b95f68375c8d5b1a689e0be52984a8b561c303"
         },
         "upstream_commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643"
       },
-      "preserved_native_invocation": true,
+      "preserved_native_invocation": false,
       "follow_upstream_description": true
     },
     {

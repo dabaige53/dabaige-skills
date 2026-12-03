@@ -4,4 +4,4 @@ interface:
   default_prompt: "使用 $research，研究一手资料并保存带引用的发现。"
 
 policy:
-  allow_implicit_invocation: true
+  allow_implicit_invocation: false
