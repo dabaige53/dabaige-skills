@@ -34,7 +34,7 @@ ln -s "$PWD/dabaige-skills/skills/workflow/project-maintenance" ~/.claude/skills
 | [think-hard](skills/workflow/think-hard) | Use $think-hard for independent reasoning and alternative solutions. |
 | [todoist-task-writing](skills/workflow/todoist-task-writing) | 规范 Todoist 个人待办及 AI 自动化异常的创建、更新、去重、简洁描述、复杂子任务、人工决策与回读。 |
 
-## 收录的第三方 Skills（83）
+## 收录的第三方 Skills（85）
 
 保留上游许可证，部分有本地修改，详见 [第三方声明](THIRD_PARTY_NOTICES.md)。
 
@@ -50,6 +50,7 @@ ln -s "$PWD/dabaige-skills/skills/workflow/project-maintenance" ~/.claude/skills
 | [stageshow](skills/creative/stageshow) | [benjitaylor/skills](https://github.com/benjitaylor/skills/tree/main/stageshow) | MIT |
 | [ui-skills-root](skills/creative/ui-skills-root) | [ibelick/skills](https://github.com/ibelick/skills/tree/main/skills/ui-skills-root) | MIT |
 | [unslop](skills/creative/unslop) | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/unslop) | MIT |
+| [web-design-guidelines](skills/creative/web-design-guidelines) | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines) | MIT |
 | [benchmark-checklist](skills/development/benchmark-checklist) | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/benchmark-checklist) | MIT |
 | [blast-radius](skills/development/blast-radius) | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/blast-radius) | MIT |
 | [cli-creator](skills/development/cli-creator) | [openai/skills](https://github.com/openai/skills/tree/main/skills/.curated/cli-creator) | Apache-2.0 |
@@ -59,6 +60,7 @@ ln -s "$PWD/dabaige-skills/skills/workflow/project-maintenance" ~/.claude/skills
 | [playwright-interactive](skills/development/playwright-interactive) | [openai/skills](https://github.com/openai/skills/tree/main/skills/.curated/playwright-interactive) | Apache-2.0 |
 | [retro](skills/development/retro) | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/retro) | MIT |
 | [tdd](skills/development/tdd) | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/tdd) | MIT |
+| [vercel-react-best-practices](skills/development/vercel-react-best-practices) | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices) | MIT |
 | [architect](skills/pstack/architect) | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/architect) | MIT |
 | [arena](skills/pstack/arena) | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/arena) | MIT |
 | [create-formal-verification-skill](skills/pstack/create-formal-verification-skill) | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/create-formal-verification-skill) | MIT |

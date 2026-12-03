@@ -14,6 +14,7 @@
 | stageshow | [benjitaylor/skills](https://github.com/benjitaylor/skills/tree/main/stageshow) | MIT | 仅附加 agents/openai.yaml |
 | ui-skills-root | [ibelick/skills](https://github.com/ibelick/skills/tree/main/skills/ui-skills-root) | MIT | 仅附加 agents/openai.yaml |
 | unslop | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/unslop) | MIT | 仅附加 agents/openai.yaml |
+| web-design-guidelines | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines) | MIT | 仅附加 agents/openai.yaml |
 | benchmark-checklist | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/benchmark-checklist) | MIT | 已修改 |
 | blast-radius | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/blast-radius) | MIT | 已修改 |
 | cli-creator | [openai/skills](https://github.com/openai/skills/tree/main/skills/.curated/cli-creator) | Apache-2.0 | 仅附加 agents/openai.yaml |
@@ -23,6 +24,7 @@
 | playwright-interactive | [openai/skills](https://github.com/openai/skills/tree/main/skills/.curated/playwright-interactive) | Apache-2.0 | 已修改 |
 | retro | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/retro) | MIT | 仅附加 agents/openai.yaml |
 | tdd | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/tdd) | MIT | 仅附加 agents/openai.yaml |
+| vercel-react-best-practices | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices) | MIT | 仅附加 agents/openai.yaml |
 | architect | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/architect) | MIT | 仅附加 agents/openai.yaml |
 | arena | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/arena) | MIT | 仅附加 agents/openai.yaml |
 | create-formal-verification-skill | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/create-formal-verification-skill) | MIT | 已修改 |
