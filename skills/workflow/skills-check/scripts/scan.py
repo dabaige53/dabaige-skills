@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """List skills-check candidates in Skill directories.
 
-    scan.py [paths ...] [--signal NAME] [--max N]
+    scan.py [paths ...] [--signal NAME | --check-links] [--max N]
 
 Each path is a Skill directory, a folder of Skills, or a Markdown file inside a Skill.
 Candidates print under each signal as `path:line  text`. The script never edits files.
@@ -21,6 +21,8 @@ from urllib.parse import unquote
 
 SIGNALS = ["cross-skill", "skill-reference", "install-path", "broken-link", "missing-path", "duplicate", "denial",
            "vague-caution", "every-output", "exception-chain", "closing-summary"]
+
+LINK_SIGNALS = ("broken-link", "cross-skill")
 
 MAX_BYTES = 1_000_000
 NEAR_LIMIT = 2000
@@ -281,12 +283,14 @@ def duplicates(entries, rep):
                           [(first[0], first[1]), (second[0], second[1])])
 
 
-def scan(paths, rep):
+def scan(paths, rep, *, require_readable=False):
     files = markdown_files(paths)
     entries = []
     for path in files:
         text = read(path)
         if text is None:
+            if require_readable:
+                rep.notes.append(f"Skipped unreadable or oversized file: {show(path)}")
             continue
         home = skill_root(path)
         home = Path(os.path.abspath(home)) if home else None
@@ -319,14 +323,18 @@ def scan(paths, rep):
                 for pattern, signal in ((VAGUE, "vague-caution"), (EVERY, "every-output")):
                     if pattern.search(sentence):
                         rep.add(signal, path, number, sentence)
-    duplicates(entries, rep)
+    if "duplicate" in rep.only:
+        duplicates(entries, rep)
     return files
 
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description="List skills-check candidates. Never edits files.")
     parser.add_argument("paths", nargs="*", default=["."], help="Skill directories or files (default: .)")
-    parser.add_argument("--signal", action="append", default=[], metavar="NAME", help="show only this signal; repeatable")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--signal", action="append", default=[], metavar="NAME", help="show only this signal; repeatable")
+    mode.add_argument("--check-links", action="store_true",
+                      help="fail on broken local file links, links outside the Skill, or skipped Markdown files")
     parser.add_argument("--max", type=int, default=30, metavar="N", help="candidates shown per signal (default: 30)")
     args = parser.parse_args(argv)
     unknown = sorted(set(args.signal) - set(SIGNALS))
@@ -338,10 +346,10 @@ def main(argv=None):
         parser.error("not found: " + ", ".join(missing))
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(errors="replace")
-    report = Report(args.signal)
-    files = scan(paths, report)
+    report = Report(LINK_SIGNALS if args.check_links else args.signal)
+    files = scan(paths, report, require_readable=args.check_links)
     print(report.render(len(files), max(args.max, 1)))
-    return 0
+    return int(args.check_links and bool(any(report.items.values()) or report.notes))
 
 
 if __name__ == "__main__":
