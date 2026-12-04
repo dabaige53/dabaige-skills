@@ -1,9 +1,6 @@
 ---
 name: find-docs
-description: >-
-  Use Context7 for current documentation and examples on any library, framework,
-  SDK, CLI tool, or cloud service. Always use for API syntax, configuration,
-  migrations, setup, and tool-specific debugging.
+description: Use Context7 for current documentation and examples on any library, framework, SDK, CLI tool, or cloud service. Always use for API syntax, configuration, migrations, setup, and tool-specific debugging.
 ---
 
 # Documentation Lookup

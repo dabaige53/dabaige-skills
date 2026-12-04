@@ -1,11 +1,11 @@
 ---
-disable-model-invocation: true
 name: ui-skills-root
 description: Use before UI-related work to select the smallest useful UI Skills context through the ui-skills CLI.
 license: MIT
 metadata:
   author: ibelick
   version: "1.0.0"
+disable-model-invocation: true
 ---
 
 # UI Skills Root

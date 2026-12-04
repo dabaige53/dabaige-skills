@@ -1,7 +1,7 @@
 ---
 name: engram-memory
+description: 'ALWAYS ACTIVE — Selective persistent memory: preserve verified, durable knowledge worth reconstructing, with safe topic updates and host-owned lifecycle.'
 disable-model-invocation: true
-description: "ALWAYS ACTIVE — Selective persistent memory: preserve verified, durable knowledge worth reconstructing, with safe topic updates and host-owned lifecycle."
 ---
 # Engram Persistent Memory — Protocol
 
