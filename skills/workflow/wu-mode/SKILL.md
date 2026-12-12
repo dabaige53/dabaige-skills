@@ -83,11 +83,13 @@ Read the leaf skill in full for any principle you apply. Each entry names when i
 
 通过当前客户端提供的工具实现 playbook 的步骤。Cursor 的子 Agent、模型、`/loop` 和控制工具名称按实际可用能力对应。状态跟进可用当前会话的等待与检查工具。只读取当前项目的工作记录，缺少可用的验证入口时说明实际验证边界。文中 `poteto-mode` 指本技能。某个同名 Skill 在当前客户端不可用时，优先使用当前已安装的等价 Skill 或工具完成其对应步骤。
 
+保留原 Playbook 的步骤顺序、任务列表和 Reply 结构。使用当前客户端对应的任务管理工具展示进度；没有此工具时在回复中按原步骤展示。模型以当前角色配置为准；Playbook 中的默认模型名称不覆盖已配置的角色模型。
+
 ## Playbooks
 
 Match the task to a playbook and open its steps at `playbooks/<title>.md`, with the title in kebab case. Copy its steps into the todolist tool first. Large, cross-cutting, or unattended work, or a task no playbook fits, routes to the **figure-it-out** skill.
 
-Investigation, Bug fix, Perf issue, Hillclimb, Runtime forensics, Trace forensics, Feature, Refactoring, Prototype, Visual parity, Authoring a skill, Eval, Babysit, Shipping, Autonomous run, Autopilot-full, Autopilot-stack, Session pickup, Pause safely, Multi-phase plan, Worktree cleanup, Opening a PR.
+Investigation, Bug fix, Perf issue, Hillclimb, Runtime forensics, Trace forensics, Feature, Refactoring, Prototype, UI implementation, Visual parity, Authoring a skill, Eval, Babysit, Shipping, Autonomous run, Autopilot-full, Autopilot-stack, Session pickup, Pause safely, Multi-phase plan, Worktree cleanup, Opening a PR.
 
 ### Wu 的补充入口
 

@@ -2337,7 +2337,7 @@
       "baseline": {
         "files": {
           "LICENSE": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
-          "SKILL.md": "18c09e60af62d15be0ca205de4c677f76414d49528ae3c189e1d436199231984",
+          "SKILL.md": "b470ce13b58f9040892fa4c3ffee9a1a1c9419e65f81c59237e9f89b601c4481",
           "agents/openai.yaml": "e3d97f5f629085a336ae7399314486f9ff2ab186a23ff5b6a9903f18ce6bff84",
           "playbooks/authoring-a-skill.md": "f1ab77d669e3b910fd94b20333b570a0d4c86ea457d01d5ed8d7ed6abb378d58",
           "playbooks/autonomous-run.md": "ff003348336b2a6b18c96e0e86cc6531847f207800c473c381c1daf1ec37d5cd",
@@ -2372,9 +2372,13 @@
           "scripts/watch-pr/render.ts": "d4ec5e1235b9732163e8fb94f0d3825952bc4d4779bb922288643fdbd4621f29",
           "scripts/watch-pr/types.ts": "daa66c56220bae084c18cc6d3b0a2c66c0e72206d298e40973b44ee085ce16d2",
           "scripts/watch-pr/watch-pr": "d955603be6cc0e8b8ffcec722f635192b2261410b1f2929abea94480e47eb5d4",
-          "scripts/worktree-audit.sh": "ff61f1c71b5575997c0627825a994c96ca3db8672bf8bc1a165e36d5d900f7dc"
+          "scripts/worktree-audit.sh": "ff61f1c71b5575997c0627825a994c96ca3db8672bf8bc1a165e36d5d900f7dc",
+          "playbooks/ui-implementation.md": "87fa590ef7fe391374e369193c78937963efe9c4952b6663880a036d4add3a7f"
         },
         "upstream_commit": "940b566aa2e4443507342e225640a2c7bc4f0377"
+      },
+      "adaptation": {
+        "changes": "Keep pstack progress and reply formats across clients. Add UI implementation and respect configured role models."
       }
     },
     {
@@ -2411,10 +2415,13 @@
       "baseline": {
         "files": {
           "LICENSE": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
-          "SKILL.md": "c02c26cca3906bfd57829535f8fa7ee9e00df037b4dbb24e5f85ec9e12710b48",
+          "SKILL.md": "e716be46b0dd562995c9f6251413fc3aee962b74f66174c31bca183c090547f1",
           "agents/openai.yaml": "c997fbaa63463caf2425b2a204d2f6a0207432a6766a82e5b8b10722ea50dcac"
         },
         "upstream_commit": "940b566aa2e4443507342e225640a2c7bc4f0377"
+      },
+      "adaptation": {
+        "changes": "Clarify when to catch errors and prohibit silent fallbacks."
       }
     },
     {
@@ -2491,10 +2498,13 @@
       "baseline": {
         "files": {
           "LICENSE": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
-          "SKILL.md": "58903529d733b1c1a7c9ccf127d45ef3c7d0d9f0b81164a4dc6b80efe6f2912b",
+          "SKILL.md": "0f8e20991f66810ebba83a99a30579de3651fbb429529bf46e40f413dd6a30be",
           "agents/openai.yaml": "bdc6933a39ab1ce48ee99dee48f3e16bae85a6c4019640e3ab210c42779be147"
         },
         "upstream_commit": "940b566aa2e4443507342e225640a2c7bc4f0377"
+      },
+      "adaptation": {
+        "changes": "Prefer layout over redundant labels and remove actions that serve no purpose."
       }
     },
     {
@@ -2651,10 +2661,13 @@
       "baseline": {
         "files": {
           "LICENSE": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
-          "SKILL.md": "22d27deffb0a3726858d0d4b02d71acd4a3eb4d44e218bc89b66e49dc9823937",
+          "SKILL.md": "c47edcd7c3ae3682acf6ebff62f614d3103e9ceb76838d43e811c1483abf6ee3",
           "agents/openai.yaml": "1b0d58038730707f93407af0298902c7972a25e1587bc7c9951724331a186b83"
         },
         "upstream_commit": "940b566aa2e4443507342e225640a2c7bc4f0377"
+      },
+      "adaptation": {
+        "changes": "Distinguish useful extraction from pass-through wrappers, even for one caller."
       }
     },
     {
