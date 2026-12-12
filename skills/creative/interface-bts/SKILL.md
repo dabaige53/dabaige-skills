@@ -169,7 +169,7 @@ For scroll, gestures, pointer paths or a JS animation library, write a small dri
 `scripts/capture.mjs` saves every poster as images, at A4 proportions: as it opens (its hero moment) and at each moment in its row, in each theme, as PNG and WebP.
 
 ```bash
-node .claude/skills/interface-bts/scripts/capture.mjs http://localhost:3000/specs --themes light,dark --scale 2 --out specs-out
+node "${SKILL_DIR:?Set SKILL_DIR to the directory containing this SKILL.md}/scripts/capture.mjs" http://localhost:3000/specs --themes light,dark --scale 2 --out specs-out
 ```
 
 Run it from the project's root, with the path to wherever the skill is installed. It needs Playwright with Chromium in the project (`npm i -D playwright && npx playwright install chromium`). Themes are set through the system colour scheme; an app that keeps its own choice is told it with `--theme-init "localStorage.setItem('theme', THEME)"`. The toolbar's settings ride in the address, so `.../specs?layout=landscape&font=hand` captures them. It keeps the page's own fixed chrome off the shots and reports any error the page logged while it ran. The images go to `specs-out/` in the project: add it to `.gitignore` unless the user wants them committed. Look at the images before handing them over.
