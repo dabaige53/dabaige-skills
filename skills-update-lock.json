@@ -4227,6 +4227,47 @@
         "upstream_commit": "d6a9216cb6f70efaec9906aa923dd4a3d4b1f5a3",
         "installation_verified": false
       }
+    },
+    {
+      "name": "no-prose",
+      "path": "skills/workflow/no-prose",
+      "mode": "custom",
+      "state": "启用",
+      "source_url": "https://github.com/cursor/plugins/tree/main/pstack/skills/no-prose",
+      "repo": "cursor/plugins",
+      "branch": "main",
+      "prefix": "pstack/skills/no-prose",
+      "preserved_implicit_invocation": false,
+      "preserved_native_invocation": false,
+      "baseline": {
+        "files": {
+          "LICENSE": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
+          "SKILL.md": "1287b292abb6ee677607630cefe6ac49f2008348dd01b46446f179c46e08ba6f",
+          "agents/openai.yaml": "36380b10294abb9ed1872002ba60ee81c80eb47031a75eff31b293e26a93936b"
+        },
+        "upstream_commit": "67f6abcbeaa4b549c30f7fd7074424b3f747dcab"
+      }
+    },
+    {
+      "name": "wu-help",
+      "path": "skills/workflow/wu-help",
+      "mode": "custom",
+      "state": "启用",
+      "source_url": "https://github.com/cursor/plugins/tree/main/pstack/skills/poteto-help",
+      "repo": "cursor/plugins",
+      "branch": "main",
+      "prefix": "pstack/skills/poteto-help",
+      "preserved_implicit_invocation": false,
+      "preserved_native_invocation": false,
+      "baseline": {
+        "files": {
+          "LICENSE": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
+          "SKILL.md": "92ef278174eaf62b904060f2d5e7980f8e10a876b4313d89f566a3db79a98fc0",
+          "agents/openai.yaml": "c274807b7dbcf327d6aa4074181e9c419e5083357b0f725d4639163109a20b65"
+        },
+        "upstream_commit": "67f6abcbeaa4b549c30f7fd7074424b3f747dcab"
+      },
+      "preserved_name": "wu-help"
     }
   ]
 }

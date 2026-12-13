@@ -1,0 +1,6 @@
+interface:
+  display_name: "wu-help"
+  short_description: "按任务查找合适的 Skill 和使用方式"
+  default_prompt: "使用 $wu-help 根据当前任务推荐一个入口，并给出可复制的提示词。"
+policy:
+  allow_implicit_invocation: false

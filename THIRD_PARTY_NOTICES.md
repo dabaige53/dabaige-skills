@@ -89,6 +89,8 @@
 | technical-writing | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/technical-writing) | MIT | 仅附加 agents/openai.yaml |
 | triage | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/triage) | MIT | 已修改 |
 | writing-for-agents | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/productivity/writing-for-agents) | MIT | 仅附加 agents/openai.yaml |
+| no-prose | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/no-prose) | MIT | 已修改 |
+| wu-help | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/poteto-help) | MIT | 已修改 |
 | wu-mode | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/poteto-mode) | MIT | 已修改 |
 
 `skills/workflow/oasis-dita/references/oasis-dita/` 摘录自 OASIS DITA 1.3 规范，版权归 OASIS Open 所有，文件内保留原版权声明。

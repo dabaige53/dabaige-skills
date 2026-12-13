@@ -125,6 +125,8 @@ ln -s "$PWD/dabaige-skills/skills/workflow/project-maintenance" ~/.claude/skills
 | [technical-writing](skills/workflow/technical-writing) | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/technical-writing) | MIT |
 | [triage](skills/workflow/triage) | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/triage) | MIT |
 | [writing-for-agents](skills/workflow/writing-for-agents) | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/productivity/writing-for-agents) | MIT |
+| [no-prose](skills/workflow/no-prose) | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/no-prose) | MIT |
+| [wu-help](skills/workflow/wu-help) | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/poteto-help) | MIT |
 | [wu-mode](skills/workflow/wu-mode) | [backnotprop/pstack](https://github.com/backnotprop/pstack/tree/main/skills/poteto-mode) | MIT |
 
 ## 许可证
