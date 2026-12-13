@@ -49,3 +49,20 @@ jobs:
       - name: Report update failures
         if: steps.update.outputs.status != '0'
         run: exit 1
+
+  discover-pstack:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - name: Check out main
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Discover missing pstack skills
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -B scripts/discover_pstack.py --notify
