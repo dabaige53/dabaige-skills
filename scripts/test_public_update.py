@@ -64,6 +64,36 @@ class PublicSkillUpdateTests(unittest.TestCase):
             self.assertIs(front["disable-model-invocation"], False)
             self.assertIs(front["user-invocable"], True)
 
+    # @wu-test type=boundary | scope=validate_candidate | protects=行内示例误报缺失文件或真实坏链接被忽略
+    def test_inline_example_and_missing_link(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            skill = root / "SKILL.md"
+            skill.write_text("---\nname: sample\ndescription: Demo\n---\n`[Open](...)`")
+            updater.validate_candidate(root)
+            skill.write_text(skill.read_text() + " [real](missing.md)")
+            with self.assertRaisesRegex(updater.UpdateError, "missing.md"):
+                updater.validate_candidate(root)
+
+    # @wu-test type=behavior | scope=preserve_overlays | protects=更新覆盖跨平台安装路径或生成指向不存在规则的链接
+    def test_path_overlays(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            skill = root / "SKILL.md"
+            for name, old, expected in [
+                ("cli-creator", "$CODEX_HOME/skills/<tool-name>", "${CODEX_HOME:-$HOME/.codex}"),
+                ("interface-bts", "node .claude/skills/interface-bts/scripts/capture.mjs", "${SKILL_DIR:?"),
+            ]:
+                skill.write_text("---\nname: sample\ndescription: Demo\n---\n" + old)
+                updater.preserve_overlays(root, root, {"name": name})
+                self.assertIn(expected, skill.read_text())
+            (root / "rules").mkdir()
+            (root / "rules/a.md").touch()
+            ref = root / "REFERENCE.md"
+            ref.write_text("[A](./a.md) [B](./b.md)")
+            updater.preserve_overlays(root, root, {"name": "vercel-react-best-practices"})
+            self.assertEqual(ref.read_text(), "[A](./rules/a.md) [B](./b.md)")
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -296,7 +296,25 @@ def preserve_overlays(current: Path, candidate: Path, item: dict[str, Any]) -> N
     if candidate_frontmatter.get("disable-model-invocation", False) != (not auto_allowed):
         data = set_model_invocation(data, auto_allowed)
     data = preserve_user_invocation(data, original.get("user-invocable", True))
+    # Keep the two installation-path corrections from the local editions.
+    if item.get("name") == "cli-creator":
+        data = data.replace(b"$CODEX_HOME/skills/<tool-name>", b"${CODEX_HOME:-$HOME/.codex}/skills/<tool-name>")
+    elif item.get("name") == "interface-bts":
+        data = data.replace(
+            b"node .claude/skills/interface-bts/scripts/capture.mjs",
+            b'node "${SKILL_DIR:?Set SKILL_DIR to the directory containing this SKILL.md}/scripts/capture.mjs"',
+        )
     skill.write_bytes(data)
+    reference = candidate / "REFERENCE.md"
+    if item.get("name") == "vercel-react-best-practices" and reference.is_file():
+        # The compiled reference inherits sibling links from rules/*.md.
+        text = reference.read_text(encoding="utf-8")
+        def rule_link(match):
+            filename = match.group(1)
+            if not (candidate / filename).exists() and (candidate / "rules" / filename).is_file():
+                return "](./rules/" + filename + ")"
+            return match.group(0)
+        reference.write_text(re.sub(r"\]\(\./([a-zA-Z0-9_-]+\.md)\)", rule_link, text), encoding="utf-8")
 
 
 def localize_plugin_links(candidate: Path, target: Path, item: dict, entries: list[dict], root: Path) -> None:
@@ -337,6 +355,7 @@ def validate_candidate(directory: Path, installed_target: Path | None = None, sk
         except UnicodeDecodeError as exc:
             raise UpdateError(f"invalid UTF-8 Markdown: {markdown.relative_to(directory)}") from exc
         text = re.sub(r"```.*?```", "", text, flags=re.DOTALL)
+        text = re.sub(r"`[^`\n]+`", "CODE", text)
         for match in LINK_RE.finditer(text):
             raw = match.group(1).strip()
             if not raw:

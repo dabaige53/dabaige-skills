@@ -732,7 +732,7 @@
       "baseline": {
         "files": {
           "LICENSE.txt": "4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9",
-          "SKILL.md": "1a766933b5e4a50c514bb1013714972711ffeff8d49495b95556527d9748c93c",
+          "SKILL.md": "54fc0e611d37fae904ac7f068854986bb747c7d8c4f718f7eba58459659c2b60",
           "agents/openai.yaml": "6d33995f7de19ecd62c067ea8b6cc5edd82bc89b3e00ee0ae01401fea687fadb",
           "references/agent-cli-patterns.md": "ac11612b780a80a97b15a5ffca23b21a182f854003911cce2363dd69b6126272"
         },
@@ -1415,7 +1415,7 @@
         "files": {
           "LICENSE": "9a414a4a5f6b41f3d3d43a0538cf14749ba9233a5db58287e21aef91293c55e5",
           "README.md": "29ea0eb37da05114a3ed5d9ac8b3bce057ea150b0c8bf630c0858073feb53901",
-          "SKILL.md": "ba29d4c1aa4131075a4ad26bfc26321c37a3574bfb5279f1882bd3770a0caf19",
+          "SKILL.md": "d151d390914a4bea382a49143e62142dc3a2d3968f90b75ca93e1af752bac0cc",
           "agents/openai.yaml": "f354da17d1ab4e56569e2464de29884054c4f875f9a414a0cc651e6fa09b54e5",
           "assets/example/copy-spec-sheet.tsx": "6caae49a153885e7698d10d8414a02a9b26f80557e5e99febd606f4f58e0e5be",
           "assets/example/copy.module.css": "396d7a69e7fac35b6ef24221d944b2d1ea000317a1f5885c4526826307623f29",
