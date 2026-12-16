@@ -34,12 +34,12 @@
           "SKILL.md": "14aebe8d4e152cf970d0b469349180548aae20817ea573fb1db732f18b75e3bd",
           "agents/openai.yaml": "4a4439a8491cdcf0ada4e36e8c1a9ab8b2c4491588b1da61aff8678a940aee0d"
         },
-        "upstream_commit": "4cf254eb8ad1036500595515332f8b3030c25cce"
+        "upstream_commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3"
       },
       "preserved_native_invocation": true,
       "last_result": {
         "status": "repository_synced",
-        "upstream_commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+        "upstream_commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
         "installation_verified": false
       }
     },
@@ -60,7 +60,7 @@
           "SKILL.md": "1ab39e6b027013c794338685c63ac6d170997d09deac7bbc614d1577e32d8508",
           "agents/openai.yaml": "3ba17b71183d96903daed2303ba9cafeb03f44d4b44cfd374d70b6d43d9b4a8a"
         },
-        "upstream_commit": "147a2302d0e023771af7554e55251643a91e0b57"
+        "upstream_commit": "ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108"
       },
       "replaced_source": {
         "repo": "mattpocock/skills",
@@ -70,7 +70,7 @@
       },
       "last_result": {
         "status": "repository_synced",
-        "upstream_commit": "147a2302d0e023771af7554e55251643a91e0b57",
+        "upstream_commit": "ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108",
         "installation_verified": false
       }
     },
@@ -89,12 +89,12 @@
           "SKILL.md": "7de372c13488f1ee96cc11cd8907b56b6809cc93eef776eeddd37de6b6cbe3fe",
           "agents/openai.yaml": "71a0a8bd27a68b2a18a6ea4604767d81e45492e8ab1f7bf56a7b17ee22558af3"
         },
-        "upstream_commit": "4cf254eb8ad1036500595515332f8b3030c25cce"
+        "upstream_commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3"
       },
       "preserved_native_invocation": false,
       "last_result": {
         "status": "repository_synced",
-        "upstream_commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+        "upstream_commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
         "installation_verified": false
       }
     },
@@ -113,13 +113,13 @@
           "SKILL.md": "f0596f6b01bf15857a2f237f1243cb70e38663d6bf44f13955c83fb0263ca5bb",
           "agents/openai.yaml": "ff46e5901d1408199c9c81034a902484e8e7f0599faa3d68020632abc02dd005"
         },
-        "upstream_commit": "4cf254eb8ad1036500595515332f8b3030c25cce"
+        "upstream_commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3"
       },
       "preserved_implicit_invocation": true,
       "preserved_native_invocation": true,
       "last_result": {
         "status": "repository_synced",
-        "upstream_commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+        "upstream_commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
         "installation_verified": false
       }
     },
@@ -168,12 +168,12 @@
           "SKILL.md": "ca2afce7fb552efd91d73378838c927d7ed29b52d54ee1b29e8eab1ce9d38ba0",
           "agents/openai.yaml": "2a6b16e784b0bc8384d44da56c59f1f4fbfce766dd15784d1c900c0348f33960"
         },
-        "upstream_commit": "9f2004b9112780c68719544b7459ee228a238f0d"
+        "upstream_commit": "ab32ce1290c7f7c8f169395621f8899348acae21"
       },
       "preserved_description": "Use Context7 for current documentation and examples on any library, framework, SDK, CLI tool, or cloud service. Always use for API syntax, configuration, migrations, setup, and tool-specific debugging.",
       "last_result": {
         "status": "repository_synced",
-        "upstream_commit": "9f2004b9112780c68719544b7459ee228a238f0d",
+        "upstream_commit": "ab32ce1290c7f7c8f169395621f8899348acae21",
         "installation_verified": false
       }
     },
@@ -192,13 +192,13 @@
           "SKILL.md": "492601ad352134c93da9b2a4fe4346219af6d3230b59f6881cb2bccf13167888",
           "agents/openai.yaml": "83f7497cc43cc80f64bacf1e19b95f68375c8d5b1a689e0be52984a8b561c303"
         },
-        "upstream_commit": "4cf254eb8ad1036500595515332f8b3030c25cce"
+        "upstream_commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3"
       },
       "preserved_native_invocation": false,
       "follow_upstream_description": true,
       "last_result": {
         "status": "repository_synced",
-        "upstream_commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+        "upstream_commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
         "installation_verified": false
       }
     },
@@ -218,13 +218,13 @@
           "SKILL.md": "05e01f0192b6a1f39a6871fae3ba311916317881cc74bd47eca3dcda86875c1b",
           "agents/openai.yaml": "d160cf07b4dddfd46cc77fa5ce625e8e8f3f97c6e9862aac01d51e099ee9f5ca"
         },
-        "upstream_commit": "4cf254eb8ad1036500595515332f8b3030c25cce"
+        "upstream_commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3"
       },
       "preserved_implicit_invocation": false,
       "preserved_native_invocation": false,
       "last_result": {
         "status": "repository_synced",
-        "upstream_commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+        "upstream_commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
         "installation_verified": false
       }
     },
@@ -240,7 +240,7 @@
       "baseline": {
         "files": {
           "LICENSE": "bb7e12e91fecef43024111123ff784cec6c485585561d8b552557c0173b3ed29",
-          "SKILL.md": "1164745792e9b131664915881a15adbfcf9404f2aeddf00bc9c6d82428fd1ac4",
+          "SKILL.md": "a2cbbe6dd4b86407d447f0fba77a2aa8c02aff9454e96e7b4bf052cb4a21f74d",
           "agents/openai.yaml": "18e8a8f13c61514055423b6ad4966b25c6392e656f0da874ef8203b0d351d632",
           "assets/example-arc-diagram-dark.html": "acd6b0c9d174b7d915d1e4e1a98a6019c30b02b8e5264f53f4ef2657dcbde77e",
           "assets/example-arc-diagram-full.html": "e785227378c5bde8a09d323ba743cf0f53b8dccb5e029325e99cccaed6a8f669",
@@ -442,12 +442,12 @@
           "assets/example-slopegraph-dark.html": "36cdffff3d70fa34b091dd0e7814a8892cc6c3436525c666402d790cbbdc5ecc",
           "assets/example-slopegraph-full.html": "1815f1854f486c5163780f2d8f9cf9c0b96a7e42594099dfb31bd14c453a1f55",
           "assets/example-slopegraph.html": "c20f22a1ba7ae6388d3fae506927242173475f6447da655a96f06f92adfd706e",
-          "assets/example-state-dark.html": "d5a29f22ee80fef6fe6f857e767fb0bf4afca8bc8f8cbb478f33286d76f88706",
-          "assets/example-state-full.html": "683febd8bf1c1658f52f44829d2e72e73453484b54d36409737961718fa2a83c",
+          "assets/example-state-dark.html": "d0a296039ce1dab7da726caee64b8c9b6cdeb09a1e718ec85ef64a791c808f0c",
+          "assets/example-state-full.html": "f0cbf55b97e1f86bacd31a1a1ecaef5ad66f0ce27f5935e1005d4d06d844551b",
           "assets/example-state-lifecycle-dark.html": "caf933ffcfffd7cc46e4354d5d3dd4d2c0ea8fc5c56e5fefb9b0ec63dc3358d9",
           "assets/example-state-lifecycle-full.html": "6b354ce8290c458d3fdce5d30f8f759c8879c9ca490c115156ff6e746c4d3cc2",
           "assets/example-state-lifecycle.html": "0c8406d87facec01143bc4356d896a3ffdc7c429ae481e7ee9fbcd06bfae674c",
-          "assets/example-state.html": "33a210ded8261c3117222a7d897a17ccddae89267c4779f19eeaf868a5545a15",
+          "assets/example-state.html": "519aa5e4f202e148fe671f3ca5a755ff7d5ef4f83f572994dd081779bf465d0d",
           "assets/example-steps-dark.html": "8b843dc4b13dab50ee21655c3fda409a391e8b2c4e57a9e1e677a1388d2c6bcc",
           "assets/example-steps-full.html": "7b61dc17af1da242c6ddbb3957b592975a400482b359cb7649355ac82f77cda5",
           "assets/example-steps.html": "86c1a6acba504c9d04237c5a66d94dce01ef64ec4f89edca16a5fa8a74f6f14d",
@@ -495,9 +495,9 @@
           "assets/template-motion.html": "0dc228e58e5810fe99d80b0895515bb9a7f129ced1de2960d343f1e9539d5359",
           "assets/template-terminal.html": "d449b50f439214cef9025b91f7ad4d8f786c0f329496aa95b5ea864c1586708d",
           "assets/template.html": "f6978a9d50dd286f32ab149bcf505261b9fc331df7320071f87509a285dee7f4",
-          "references/animation.md": "32c42b24832bfea8a5ee8a7e44b2fec0a9243bb7b8afe408caa379ad5f74774a",
+          "references/animation.md": "aad490e3b8f1b4c00bfb6a0bbcf16f4af2374fcf4cb02670b3a30eae8810579d",
           "references/doctor.md": "19228cd42208e136f90114ce33b672bb2077126e65995aa7bf114d2545ccbd03",
-          "references/export-registry.md": "409238517814eddd986cb9fbd6308d27111733d8e8d2263d74663539fa7738fa",
+          "references/export-registry.md": "3ca48d11265d4ada53a34c0a91c7740a75cbf232fe0fa11fd5a636487b44c0c6",
           "references/export.md": "badbc0d885318dfa4a4756f2283e69b078f748c3ee090f83cf0ba241f95bbf3c",
           "references/import-drawio.md": "55e340657f7c2f54c9be2349b4b71786779e4ae5d89fb4c1ce4f31de5e49ec08",
           "references/import-excalidraw.md": "323260ca813c3ee5c196362d6424779ee1d3cfcc1afb23329f60d59674a3aeec",
@@ -505,7 +505,7 @@
           "references/import-plantuml.md": "12b98f00c25fa417489e8ae6a9daf2e4accc8c2450d2f1ed3511fcb55567a3ed",
           "references/layout-budget.md": "1e34cc5cf8e41cd4d5c57206c576550c5f46f92ef5ff0b375b3aca8d575324aa",
           "references/onboarding.md": "a94be549785f93b6368d2067539d60aee4f95281bec8fc0c0963c5bf9e67d3c6",
-          "references/output-spec.md": "c4f47cbe340cd6020ced888c1bf1a96a91c975b78fe4704564ff89bfa6667d24",
+          "references/output-spec.md": "c3e04b81a635286e9307b3666eb7a5b8e6f4a3f0c79f4557ee534f3ee9854934",
           "references/presets/blueprint.md": "390b00eba5161327572beb384c24050944de47fb0d1d570a924bcc59e9f1badb",
           "references/presets/graphite.md": "98ec35b412a2a90d911ac282d51fee19d470e6175a18b2813a0af807db3e2dca",
           "references/presets/mono-print.md": "12d6c5bfe13fc83a1853bd2eabfae0e57cc4e5e763fc8ad4f0fe0cbedb7f0381",
@@ -516,8 +516,8 @@
           "references/primitives-core.md": "601305baed49217870dda15a0ebc879a6a560608cb63fe2108aaebee1abefbc9",
           "references/profiles.md": "2b2741a8c01ca4fcc4515dc58f9d1b4d74a9f60eca6022ad19724ac24b3e4db0",
           "references/semantic-patterns.md": "7fc5e1e4197f70767807060748f25442f98fdb4fb1d6dea682740ad601e30744",
-          "references/style-guide.md": "f7c6863281dbd7399a41473d4b3621257cbf442671a2b511464566b330ee9239",
-          "references/type-architecture-delta.md": "e5813f26e1fb924863efe70db36f112e1b9570e47335d7f6fa6e46473136e4e5",
+          "references/style-guide.md": "ca064930e6681f304ee2845a055d660969712439154ff71e28b77cc9bc4eeb8a",
+          "references/type-architecture-delta.md": "657bd9d75b9ce77f665f52f35c7cb7cdbff48dd03523a88a9f2f7d0cdad88e37",
           "references/type-architecture.md": "28260c9c0a72fe17ddf6eed7b1fff01c04f58f62bbb7147c45372574c9e38eea",
           "references/type-axonometric-plan.md": "be8ead6d582df5c19fdf611f7540c058f166929293155ab40ddc3ef524232ba6",
           "references/type-bar.md": "0e4d2c7b1df4b1c7a1c47c27db1d298f810bc73f4eb30186eda9827518d38f5b",
@@ -545,7 +545,7 @@
           "references/type-medallion.md": "a1af03521adb53431766a559e05c984ee07871fd3cf495cf63146999f56f6f42",
           "references/type-nested.md": "c16da375df52f047748c65276f564a1b0d7d2dd420170b92dbf7cdac68981516",
           "references/type-org-chart.md": "fd64716f3f419f41785c40fbabb96b36cfddcdfd0cc7ee444585f3e2b528f9c9",
-          "references/type-packet-structure.md": "2e5364a34819c686140abe10520643966f96bd1d38e1853374fd5b8a6fae4b6c",
+          "references/type-packet-structure.md": "0d8edcb2a0e86d5ff5b54ece24fa5b78ed6df977cee76e08bcf6e624b824f2c7",
           "references/type-polar.md": "11237fa0be82c3c6e963bc1aaed20283d839c7570dadfd0805e202ea129edba0",
           "references/type-procedure-chart.md": "101f8780b93d64dc6eb4c03e1a30b80508d485b294f908329f13332649464dcc",
           "references/type-process.md": "cefb9669074ecbc7cd4c78dccb941db1ae52b5bbdc5f20b66edcdf05ea7e2928",
@@ -556,7 +556,7 @@
           "references/type-sankey.md": "874866a0867e56525f11f38a11b442b9c33f02f416b632ee76aced7f3bfc2bb5",
           "references/type-sbgn.md": "56de1ca4d3b2a8e3bf9b6b490bbe8165d963875213a67960a1c67cf3bb8036a8",
           "references/type-scatter.md": "e0066ff48cf7af900eea5570abeb060ca8ebbbc60676ac677cfca997c2062b6c",
-          "references/type-schedule-network.md": "f4b5dbff04a02377b8ba90a9a4b00a3421bb014e89c157e6623c8b7a0cb9ea76",
+          "references/type-schedule-network.md": "987e04642278c3a69949758a88893520eb972b0af71c292bc5f1c713a38c646f",
           "references/type-sequence.md": "e3a109d4983a951ff670346c352529e48619c1e81db1774edfa6f05d3e93f778",
           "references/type-service-blueprint.md": "ae0475dc5972273d3ff2ab0bf53ae9947e8e35f59decef85f4422459c60c64ca",
           "references/type-state.md": "9c8ed85762d5bbb3672907bc1664ebf94bcc72850efbacf33d5ee12731053122",
@@ -565,7 +565,7 @@
           "references/type-swimlane.md": "b4c38b21b508e7fa32ab70b2ab605784cdf74bbb2492f200b1539e4247fb6fc5",
           "references/type-timeline.md": "a6b4ad26c05957835705229579f8c733b32791de9d01f9f268fea8a70228f501",
           "references/type-tree.md": "60194950ef4e46725d7670d93e405a7d4b9af44bf775c549b8f3ce63ca6ce15c",
-          "references/type-treemap.md": "7c80b1aa7f3fff205ec74261d874971f5bb09324e3cd357d58c0214acdbbf2de",
+          "references/type-treemap.md": "55d4c8f276f6e2e0a1bd24aa4614e96d80cf1b1f2b4494db58fe7b5b69dd4706",
           "references/type-uml-class.md": "2940353d4c0afeb25b8d5e830e3408d5fdec3c4c89504739f5d847e064ad12c2",
           "references/type-unit-grid.md": "f27f319d8d68348adcf99221f9c3e54bfca6fa2c9cf20c4afab5222719b26eca",
           "references/type-venn.md": "7ead49ed70f1b2506beb83e9c84862d7dbc63f1225f0e50ecc6e2b1b4a632b38",
@@ -580,16 +580,16 @@
           "scripts/mermaid_extract.py": "16d771acf3b1446554c9b0a4382dd30ba6b5a298c72a024d5eb2dfb4ff3a8a4e",
           "scripts/plantuml_extract.py": "17ab698a3daba4f694cfef2fd216208425574517f928da667febe2c7a9059953",
           "scripts/report_issue.py": "e1dd50b7086bc49b5bc35ea45fc76a580cd0bafceaf918f70ab71ceae196a81e",
-          "scripts/self_check.py": "9f99ed77551412ff928d7b9b51ba612eeec2d304c5f1bf93b76b85d97cedd093",
+          "scripts/self_check.py": "6da7988d442a4d74720ad74f1c1444068d34da8504c447ba6fd7b119f6c3b412",
           "scripts/verify_geometry.py": "e0ad60538977dfc0e3d81ba35aa1cd2626b06b34983da8d54b660ff0390b8526",
           "scripts/verify_problem_investigation.py": "46af101d9b2e3729cfa0d81bad77a924c4e2e7d4ef39d174c492f13d676ae57d"
         },
-        "upstream_commit": "649625125295c9befca4151a6c06838d2f735fd4"
+        "upstream_commit": "f2013f5efdaedc65706aaf4fecedce7687c1223e"
       },
       "preserved_native_invocation": false,
       "last_result": {
         "status": "repository_synced",
-        "upstream_commit": "649625125295c9befca4151a6c06838d2f735fd4",
+        "upstream_commit": "f2013f5efdaedc65706aaf4fecedce7687c1223e",
         "installation_verified": false
       }
     },
@@ -632,13 +632,13 @@
           "SKILL.md": "b6976f8159ee2d55c4810f955bbf6e16183c80ffcaff6f9627c0d7b6fa96fb05",
           "agents/openai.yaml": "a335723ab073f4bc5c9229426c9b14977fca8e0a7c90cbcbb1aeff974aff745e"
         },
-        "upstream_commit": "4cf254eb8ad1036500595515332f8b3030c25cce"
+        "upstream_commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3"
       },
       "preserved_implicit_invocation": false,
       "preserved_native_invocation": false,
       "last_result": {
         "status": "repository_synced",
-        "upstream_commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+        "upstream_commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
         "installation_verified": false
       }
     },
@@ -1125,12 +1125,12 @@
           "SKILL.md": "65c3316458f95a2abb4f7dddb362739b1066a10fed304af1fb5294e845ac0bfc",
           "agents/openai.yaml": "d9a91e0f0afefb37f4294f1b2e5de0b3278946ee93ae8ad4f1f5a46d53b15fe4"
         },
-        "upstream_commit": "4cf254eb8ad1036500595515332f8b3030c25cce"
+        "upstream_commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3"
       },
       "preserved_native_invocation": false,
       "last_result": {
         "status": "repository_synced",
-        "upstream_commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+        "upstream_commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
         "installation_verified": false
       }
     },
@@ -1171,12 +1171,12 @@
           "SKILL.md": "2b823fd069e031c1420180be8e0d4f5e2fd25bf2c428049e5c835c59a489b5e0",
           "agents/openai.yaml": "3cb5c842e2bf6eb999c81d67e97e90fe7c127dcbf4dcc2b048545adbe05c4892"
         },
-        "upstream_commit": "147a2302d0e023771af7554e55251643a91e0b57"
+        "upstream_commit": "ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108"
       },
       "preserved_native_invocation": false,
       "last_result": {
         "status": "repository_synced",
-        "upstream_commit": "147a2302d0e023771af7554e55251643a91e0b57",
+        "upstream_commit": "ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108",
         "installation_verified": false
       }
     },
@@ -1266,12 +1266,12 @@
           "SKILL.md": "49735f7caf5d6746bd442e8101b018e881b50b90429aedadd7cf76e59c644f9e",
           "agents/openai.yaml": "20b1db81391b7bf0963fd24f4918c64ff9a2a4db9217a837642e8fb89e45d0ce"
         },
-        "upstream_commit": "147a2302d0e023771af7554e55251643a91e0b57"
+        "upstream_commit": "ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108"
       },
       "preserved_native_invocation": false,
       "last_result": {
         "status": "repository_synced",
-        "upstream_commit": "147a2302d0e023771af7554e55251643a91e0b57",
+        "upstream_commit": "ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108",
         "installation_verified": false
       }
     },
@@ -1527,13 +1527,13 @@
           "scripts/live-browser.js": "0f85488fa680d40dc6274fa64efeadac9281928526fa7136127efee644e46081",
           "scripts/modern-screenshot.umd.js": "bb36665889124a0b6e15f16045265737449c3bdcf2712cdb08af3cfa01563e2b"
         },
-        "upstream_commit": "a5e851836e762f73cd00282c20e4311ac059303f"
+        "upstream_commit": "637e3adaa1adc72a38bbb80c82e1f200f239ceec"
       },
       "preserved_implicit_invocation": false,
       "preserved_native_invocation": false,
       "last_result": {
         "status": "repository_synced",
-        "upstream_commit": "a5e851836e762f73cd00282c20e4311ac059303f",
+        "upstream_commit": "637e3adaa1adc72a38bbb80c82e1f200f239ceec",
         "installation_verified": false
       }
     },
@@ -2124,11 +2124,11 @@
           "SKILL.md": "397f9b087415f323834cbd6bf535d5bd8383ad6d4fb9fe8d16306ada2cc1fe51",
           "agents/openai.yaml": "e1a982b63ba42bb706165a32142b6241f03cc952675d7447a2337d2e0ff4340f"
         },
-        "upstream_commit": "147a2302d0e023771af7554e55251643a91e0b57"
+        "upstream_commit": "ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108"
       },
       "last_result": {
         "status": "repository_synced",
-        "upstream_commit": "147a2302d0e023771af7554e55251643a91e0b57",
+        "upstream_commit": "ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108",
         "installation_verified": false
       }
     },
@@ -2177,11 +2177,11 @@
           "SKILL.md": "4561250721e19164b9803a20ca15e22ac834fabec35954ba901a6f7e27f097ad",
           "agents/openai.yaml": "2ff1af0ef5af1780cde0dca9f93a6a09d015d510392ab7ee81ede479220903bc"
         },
-        "upstream_commit": "147a2302d0e023771af7554e55251643a91e0b57"
+        "upstream_commit": "ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108"
       },
       "last_result": {
         "status": "repository_synced",
-        "upstream_commit": "147a2302d0e023771af7554e55251643a91e0b57",
+        "upstream_commit": "ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108",
         "installation_verified": false
       }
     },
@@ -2235,11 +2235,11 @@
           "SKILL.md": "aa329d0ceeeecb6822a7174ad76bb07a7826a3c52ceb6a588dec4138815084bb",
           "agents/openai.yaml": "b9dcdc908fc3d791d465d4ba143f9bd3ae23f2ee671074c0b95f027044592262"
         },
-        "upstream_commit": "147a2302d0e023771af7554e55251643a91e0b57"
+        "upstream_commit": "ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108"
       },
       "last_result": {
         "status": "repository_synced",
-        "upstream_commit": "147a2302d0e023771af7554e55251643a91e0b57",
+        "upstream_commit": "ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108",
         "installation_verified": false
       }
     },
@@ -2288,11 +2288,11 @@
           "SKILL.md": "05e03db1cb80662d7386f41f4d2f8098e17dd2d20a3fd21be004ded6110e571c",
           "agents/openai.yaml": "a62eeea65bfbd10c4c8cd0514521e9536613955ad452daa5c62e082f44b5fadb"
         },
-        "upstream_commit": "147a2302d0e023771af7554e55251643a91e0b57"
+        "upstream_commit": "ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108"
       },
       "last_result": {
         "status": "repository_synced",
-        "upstream_commit": "147a2302d0e023771af7554e55251643a91e0b57",
+        "upstream_commit": "ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108",
         "installation_verified": false
       }
     },
@@ -2943,11 +2943,11 @@
           "SKILL.md": "e085e46c4ce5ef07e005f19327680069118faa59f50c84e6211a557136900c33",
           "agents/openai.yaml": "1e177e9ed5b5d47d44bcbc88b69766895cd59a0dbfccecbe985ba63a6c2400c8"
         },
-        "upstream_commit": "147a2302d0e023771af7554e55251643a91e0b57"
+        "upstream_commit": "ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108"
       },
       "last_result": {
         "status": "repository_synced",
-        "upstream_commit": "147a2302d0e023771af7554e55251643a91e0b57",
+        "upstream_commit": "ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108",
         "installation_verified": false
       }
     },
@@ -3110,11 +3110,11 @@
           "SKILL.md": "775009462c559b8524a86105f6bb41a6631e99f9d6f2f65924cb2d2757c0efd5",
           "agents/openai.yaml": "6111e8e72ca40947acf9fcb61c8a2a372f854dbd808fa14c0856f5670245190a"
         },
-        "upstream_commit": "cc58f4ecda4c3206af0026671521da066ff549f8"
+        "upstream_commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32"
       },
       "last_result": {
         "status": "repository_synced",
-        "upstream_commit": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "upstream_commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "installation_verified": false
       }
     },
@@ -3135,11 +3135,11 @@
           "SKILL.md": "973230b91c287ed1b248954ed042a8ad698afe6cc50196e5602abd1fce238379",
           "agents/openai.yaml": "f263e2c1dc436c2125053d5f3669baee3d0eea1daa88d367ac58d466d4915ea2"
         },
-        "upstream_commit": "cc58f4ecda4c3206af0026671521da066ff549f8"
+        "upstream_commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32"
       },
       "last_result": {
         "status": "repository_synced",
-        "upstream_commit": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "upstream_commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "installation_verified": false
       }
     },
@@ -3183,11 +3183,11 @@
           "SKILL.md": "fac3eebe6d3ae25a5b6814c30e2ed3ed1b83f16b1576c874b590655bc0074b83",
           "agents/openai.yaml": "817a8da69b6ba410076a7174dbfc3d9ee95ce688487dab3b9d69fa1c2833a17f"
         },
-        "upstream_commit": "cc58f4ecda4c3206af0026671521da066ff549f8"
+        "upstream_commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32"
       },
       "last_result": {
         "status": "repository_synced",
-        "upstream_commit": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "upstream_commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "installation_verified": false
       }
     },
@@ -3231,11 +3231,11 @@
           "SKILL.md": "a5635de0a79b13113a6de09145dd48c1b033069d7780bfa627b0a262392e2ccd",
           "agents/openai.yaml": "fc48295994680b600f6471ddd8774611d9f26dc336d154890231faa5fa326e5d"
         },
-        "upstream_commit": "cc58f4ecda4c3206af0026671521da066ff549f8"
+        "upstream_commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32"
       },
       "last_result": {
         "status": "repository_synced",
-        "upstream_commit": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "upstream_commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "installation_verified": false
       }
     },
@@ -3256,11 +3256,11 @@
           "SKILL.md": "8c67588e6dd8863920ca968f849578316ff0a1732c6fd7f3630af7ba026c8a7c",
           "agents/openai.yaml": "55254cd19ca51a527053932084527c7463d358251021e5dbefe54a4445df8e26"
         },
-        "upstream_commit": "cc58f4ecda4c3206af0026671521da066ff549f8"
+        "upstream_commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32"
       },
       "last_result": {
         "status": "repository_synced",
-        "upstream_commit": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "upstream_commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "installation_verified": false
       }
     },
@@ -3281,11 +3281,11 @@
           "SKILL.md": "aa2520888f826775f55ca99d8a3bee7ae85259cda7b275cf711e5b9c6c322572",
           "agents/openai.yaml": "94e6e03280cb8dd4fc2e6de629f5433d6677041477b0163321130a43235d9a64"
         },
-        "upstream_commit": "cc58f4ecda4c3206af0026671521da066ff549f8"
+        "upstream_commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32"
       },
       "last_result": {
         "status": "repository_synced",
-        "upstream_commit": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "upstream_commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "installation_verified": false
       }
     },
@@ -3306,11 +3306,11 @@
           "SKILL.md": "6a49d0d2f3eed68e030df06b96f7531d630f5d313764c550a6e2c51b27146c4b",
           "agents/openai.yaml": "72dbc47a77dd6a8189d96e3a320fdb72f1539862444fe676179866c2ed9c922b"
         },
-        "upstream_commit": "cc58f4ecda4c3206af0026671521da066ff549f8"
+        "upstream_commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32"
       },
       "last_result": {
         "status": "repository_synced",
-        "upstream_commit": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "upstream_commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "installation_verified": false
       }
     },
@@ -3332,11 +3332,11 @@
           "agents/openai.yaml": "be786c9ede7a77891781903d0ae5ef49e1cac4de762b080482cc84f2cc9038a3",
           "references/patterns.md": "12e70c9419a8b3f5d6a1ab80e272c1f00a43ac0b3bbf72d68199033570e5de77"
         },
-        "upstream_commit": "cc58f4ecda4c3206af0026671521da066ff549f8"
+        "upstream_commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32"
       },
       "last_result": {
         "status": "repository_synced",
-        "upstream_commit": "cc58f4ecda4c3206af0026671521da066ff549f8",
+        "upstream_commit": "6bece8d512647b86e9767a82d5ce79814c8fcd32",
         "installation_verified": false
       }
     },
@@ -4220,11 +4220,11 @@
           "SKILL.md": "360d0e4e9cc045cb41e164277ffcda9939bdff5b056b452f40c0701edfef126d",
           "agents/openai.yaml": "585d45dd208c012be3b0552a1f98942f6004ec0ddbe09e7ea036aef3a16aab92"
         },
-        "upstream_commit": "589a5553fa12fdb489a2b551c3a289f4db7ad4c4"
+        "upstream_commit": "aa68c188ed117887708f51c7cc051a837e2f955f"
       },
       "last_result": {
         "status": "repository_synced",
-        "upstream_commit": "589a5553fa12fdb489a2b551c3a289f4db7ad4c4",
+        "upstream_commit": "aa68c188ed117887708f51c7cc051a837e2f955f",
         "installation_verified": false
       }
     },
