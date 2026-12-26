@@ -168,12 +168,12 @@
           "SKILL.md": "8032dadf64436089897a58e745ba6acc31118714da956030156796bc0cba340b",
           "agents/openai.yaml": "2a6b16e784b0bc8384d44da56c59f1f4fbfce766dd15784d1c900c0348f33960"
         },
-        "upstream_commit": "6bbb0fa974fa42a943b330eb97de208eff56473f"
+        "upstream_commit": "3925157a3b3e931f5e8fc8538d2c6ba73568f2b8"
       },
       "preserved_description": "Use Context7 for current documentation and examples on any library, framework, SDK, CLI tool, or cloud service. Always use for API syntax, configuration, migrations, setup, and tool-specific debugging.",
       "last_result": {
         "status": "repository_synced",
-        "upstream_commit": "6bbb0fa974fa42a943b330eb97de208eff56473f",
+        "upstream_commit": "3925157a3b3e931f5e8fc8538d2c6ba73568f2b8",
         "installation_verified": false
       }
     },
@@ -852,12 +852,12 @@
           "rules/ui-sdk.md": "acc2bf0736365ae8fed880d1113efbd99ee40c0992124054405f3e29b17f51df",
           "scripts/showcase-coverage.mjs": "fb593e0806414d23b51354a46881f0b2873afc226bda0926a22f83cbd60af2fa"
         },
-        "upstream_commit": "3f0c4acdb926c227e3d39f500802815f8de261c3"
+        "upstream_commit": "7d685c2bd1f478c9227ccf762c5724d98d15bbcd"
       },
       "preserved_native_invocation": false,
       "last_result": {
         "status": "repository_synced",
-        "upstream_commit": "3f0c4acdb926c227e3d39f500802815f8de261c3",
+        "upstream_commit": "7d685c2bd1f478c9227ccf762c5724d98d15bbcd",
         "installation_verified": false
       }
     },
@@ -1465,7 +1465,7 @@
       "baseline": {
         "files": {
           "LICENSE": "02bb8c3b4e70190e3986c0404ad2fd8d639b4f534252d82379cc1b502b6d1812",
-          "SKILL.md": "77f3e0e53b64a071700babf9a098e94bc264e459a8d4daee7a4490cc0f4e1abf",
+          "SKILL.md": "5a790a8397bde3d99f79f49b29b8d97d19d9c53f66117025933878744bfc5bee",
           "agents/impeccable_asset_producer.toml": "4dbdb0cfdc2466961da6b22d200f3ec7bf8bb47c27448a2e6e3c03cdbf589831",
           "agents/impeccable_documenter.toml": "4df1e09feae14414edb13c7c49b19b11861dbacba16426e93a828f700dfbada5",
           "agents/impeccable_finish_reviewer.toml": "0688c1c01766347d67037553d613076648dadca36e7b523f52e45fb260ace8a8",
@@ -1485,7 +1485,7 @@
           "reference/craft-floor.md": "af89bf8e7209a4b35dec426ccab416cab543bd84740b729c42c10e309a6999bc",
           "reference/craft.md": "9205e222bc6565b37fb504ceec93233c2d2a456802b69d16e6b1c44723907c4c",
           "reference/critique-rubric.md": "ba070404e3f61c62b40c25a5d096b803825408de12a0fbb559b1587c89692866",
-          "reference/critique.md": "c2701c41d54fe44de34d0abf083a34695e587a14ac74111f4bd3ef48ab883aa1",
+          "reference/critique.md": "794cc594ce5d52ce9b3804291176559d475f768dd6d80c13b5e7f91d57fcfce7",
           "reference/degraded/asset-producer.md": "cf726ce0c7dd1005078fbf560745d4114afe363319648cc9de42d1536370d117",
           "reference/degraded/documenter.md": "5a175082e1357b20cbf25c965e18b520700aa441d9fdb76757cc43fc590b9305",
           "reference/degraded/finish-reviewer.md": "905e318d3664baae7ac01afa8d52446e8e9aff92ed549a582cd71f6569411ae9",
@@ -1521,11 +1521,11 @@
           "reference/shape.md": "e037e5165c316255fde107dadfbdd34aaf9064941c751a066bf57014d48e2317",
           "reference/typeset.md": "e92e6b687dea48ee4b9e7456cd96d10828a79bae98ed0c31a2483cb3b7ce5ae1",
           "reference/visualize.md": "953a7c69e893d161b88789480bd21d33b583a3adfd71c7f6bdc387e78baad3ff",
-          "scripts/VERSION": "f9053f799affbb63b8aee3aae069e12943ea1e19d0d952a4449eea43c56ec94b",
+          "scripts/VERSION": "d0bb6d812c4e90e51125d492f802f07ef44caa77d04b54c86f6fb6c1e2ade20e",
           "scripts/command-metadata.json": "c6dcbeed7f13152205ca022c8f24d08683770835083f0a7325261c1c2d5f215c",
           "scripts/data/font-index-failures.json": "835f19a0a3812f3652dd6979a2ce5597f654fd01f26e1b420b92d5f42b997ce4",
           "scripts/data/font-index.json": "47edbdfaf27073c47033d1ac7dfee881be49e2dcbda7671d1157300481dde6da",
-          "scripts/engine-checksums.txt": "9c3413e7027dfcdf6c998a914291bd92de60e3fb0077b967335d255948a11b3e",
+          "scripts/engine-checksums.txt": "71073018b152387dc964cb3bbd5ae979ad336988fe6b995172b490001421dea1",
           "scripts/impeccable": "daa210c706c4768caf643e2ddcdc72bfca665f1303cb2996a3bc1144a89fedf5",
           "scripts/impeccable.cmd": "e9cc4c04fd81d5358d981eab1a09bd1393fa63d4d53aef0436c7a93f497f4e6f",
           "scripts/live-browser-dom.js": "4b379aff87ce0f485008a2b6a0dc711d00a869f5cf0ec2459279d6364fbf0c9e",
@@ -1534,13 +1534,13 @@
           "scripts/live-browser.js": "80edce2a2d4789c9f24e4bdd13c68b939ce436c997259f87a1abc61ffaa82013",
           "scripts/modern-screenshot.umd.js": "bb36665889124a0b6e15f16045265737449c3bdcf2712cdb08af3cfa01563e2b"
         },
-        "upstream_commit": "dfc1d237aa85aace4f0a0b5d3dfd14a41626803a"
+        "upstream_commit": "db524262c0fb5816e768eb54929d5ff7bcd0b143"
       },
       "preserved_implicit_invocation": false,
       "preserved_native_invocation": false,
       "last_result": {
         "status": "repository_synced",
-        "upstream_commit": "dfc1d237aa85aace4f0a0b5d3dfd14a41626803a",
+        "upstream_commit": "db524262c0fb5816e768eb54929d5ff7bcd0b143",
         "installation_verified": false
       }
     },
@@ -4320,11 +4320,11 @@
           "story/vendor/html-parser.mjs": "5f0c7878f0813d5100776844e662ebc5d9ab704210848f8d7ee2f7c8d638145f",
           "story/vendor/parse5-LICENSE.txt": "8c535800331e1e4439835555b3f9edc7fe9dee2fab0d8bbbd5a982e8b8343d4d"
         },
-        "upstream_commit": "f12ba73ab145b6461fd81f23adfa4c603d2d16f8"
+        "upstream_commit": "61a8366a3cb50b2c6c69a0b9570adce324bcce15"
       },
       "last_result": {
         "status": "repository_synced",
-        "upstream_commit": "f12ba73ab145b6461fd81f23adfa4c603d2d16f8",
+        "upstream_commit": "61a8366a3cb50b2c6c69a0b9570adce324bcce15",
         "installation_verified": false
       }
     },
