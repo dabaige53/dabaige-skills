@@ -504,7 +504,7 @@
           "references/drawing-checklist.md": "0081a5c44d94831b9f2301fb6ee3bbff469d450e082f2d7e361b4cd646f75cbe",
           "references/export-registry.md": "3ca48d11265d4ada53a34c0a91c7740a75cbf232fe0fa11fd5a636487b44c0c6",
           "references/export.md": "f9303f696f496c5743cf6d4c0c2af2be86434c8fb8c4b11b8d3d271c362bec4b",
-          "references/import-drawio.md": "55e340657f7c2f54c9be2349b4b71786779e4ae5d89fb4c1ce4f31de5e49ec08",
+          "references/import-drawio.md": "80866a342e706e96e3338bc35c580da9e33f8e8ec1b1d51c1e0b02c2b7831018",
           "references/import-excalidraw.md": "323260ca813c3ee5c196362d6424779ee1d3cfcc1afb23329f60d59674a3aeec",
           "references/import-mermaid.md": "bf40bb88a47752e2e1d757c250861105fb620e561c1d289b4fadae6f6dc55f72",
           "references/import-plantuml.md": "12b98f00c25fa417489e8ae6a9daf2e4accc8c2450d2f1ed3511fcb55567a3ed",
@@ -578,11 +578,11 @@
           "references/type-wardley.md": "4060402f648fa2ec858850f532675f52ac5d5df0b209c9c9450cc3df332114fb",
           "references/type-waterfall.md": "07db1d30ce52356884b9c7005ad473434c6104257eee0252e3487209e59d0da9",
           "references/visual-type-guide.md": "8bd109c91584232d32be9dacc765a468b879d5ac5a7edf251a631a24306c7e82",
-          "scripts/drawio_extract.py": "7d914cc6995b90dbf62fb9ad5b290a91823be954037d66de1d6140e4d0329721",
+          "scripts/drawio_extract.py": "c164a45b90c27826de9be2d96dea4f5662c4d1e4fa06e0bd0f6ad3e849d38cbe",
           "scripts/excalidraw_extract.py": "348c21ca0df162c4c338d81aa4e586f9b0d14d13e13fe5543bc4e9d6522da9c9",
           "scripts/export_pdf.py": "99a3f142a4c17af04749b01b1702f3cf7e97f8031634d629469cb75987bd64f6",
           "scripts/export_png.py": "430ddcc2d39441808bd4217fbdeb944dbb6de0be281782705a81747986d7d348",
-          "scripts/export_svg.py": "e50a5630301c327e3f337b1db39c625544622386a2749369b13536af4ba8b4df",
+          "scripts/export_svg.py": "4e74893339715e22e3f0f43a0d8a150f9114c186ac5010187f4040a92bc385d1",
           "scripts/mcp_server.py": "368ee7d3b18a053a37b688d6d0a72f7d41a35117dc0e7da815489b2956b9760b",
           "scripts/mermaid_extract.py": "16d771acf3b1446554c9b0a4382dd30ba6b5a298c72a024d5eb2dfb4ff3a8a4e",
           "scripts/plantuml_extract.py": "17ab698a3daba4f694cfef2fd216208425574517f928da667febe2c7a9059953",
@@ -591,12 +591,12 @@
           "scripts/verify_geometry.py": "e0ad60538977dfc0e3d81ba35aa1cd2626b06b34983da8d54b660ff0390b8526",
           "scripts/verify_problem_investigation.py": "46af101d9b2e3729cfa0d81bad77a924c4e2e7d4ef39d174c492f13d676ae57d"
         },
-        "upstream_commit": "aadb0331b392a43329d6bae45f5976e22a519a24"
+        "upstream_commit": "987b52658a9dd4f1677a9fdd44c26c41d259bda4"
       },
       "preserved_native_invocation": false,
       "last_result": {
         "status": "repository_synced",
-        "upstream_commit": "aadb0331b392a43329d6bae45f5976e22a519a24",
+        "upstream_commit": "987b52658a9dd4f1677a9fdd44c26c41d259bda4",
         "installation_verified": false
       }
     },
@@ -940,12 +940,12 @@
           "SKILL.md": "7586c2fa8343e3b0a11a500d8cb0a6e65fecf02af557e906217b01a718ea15af",
           "agents/openai.yaml": "bc623fb4f04969dbdff0c1557f6e1c2ceb49ac9cf0baa5f013441bdfca3da14f"
         },
-        "upstream_commit": "1d0a41d66a0c74658fb677c8064f1891cb1d7e12"
+        "upstream_commit": "0308b9c1afc108d96a429ab6b1d4d5b5eb014f2d"
       },
       "preserved_native_invocation": false,
       "last_result": {
         "status": "repository_synced",
-        "upstream_commit": "1d0a41d66a0c74658fb677c8064f1891cb1d7e12",
+        "upstream_commit": "0308b9c1afc108d96a429ab6b1d4d5b5eb014f2d",
         "installation_verified": false
       }
     },
@@ -1534,13 +1534,13 @@
           "scripts/live-browser.js": "80edce2a2d4789c9f24e4bdd13c68b939ce436c997259f87a1abc61ffaa82013",
           "scripts/modern-screenshot.umd.js": "bb36665889124a0b6e15f16045265737449c3bdcf2712cdb08af3cfa01563e2b"
         },
-        "upstream_commit": "db524262c0fb5816e768eb54929d5ff7bcd0b143"
+        "upstream_commit": "6e7765487e0753ba4ac7fd9cd8af6b6086e7d78a"
       },
       "preserved_implicit_invocation": false,
       "preserved_native_invocation": false,
       "last_result": {
         "status": "repository_synced",
-        "upstream_commit": "db524262c0fb5816e768eb54929d5ff7bcd0b143",
+        "upstream_commit": "6e7765487e0753ba4ac7fd9cd8af6b6086e7d78a",
         "installation_verified": false
       }
     },
