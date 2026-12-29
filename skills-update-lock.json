@@ -1200,18 +1200,18 @@
       "baseline": {
         "files": {
           "LICENSE": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
-          "SKILL.md": "f6ebd8685a1a2e78705a62c58d23da424709c09b52839bd515b4b711dd19bb7c",
+          "SKILL.md": "e55b8d63a7742e65861ae654fdaafe6f37daac9496f32ec0ef3878585727fc00",
           "agents/openai.yaml": "562e4fcfed087b55ca8e2aca138bb4d9caf6e57eaa79d11b1e590d9aff2d3c3b",
           "references/decision-log-template.tsv": "6779378006a2f5225e8c06deb84f1d913fb532041ebbb6e50d94600bfe3f4b76",
           "scripts/log.sh": "a65a4bc5fb7cdeadbdb7b7ff1ca4682f4d9c42420942b2977cd17b46c4ac338e"
         },
-        "upstream_commit": "e5136d82418d2db3165ea1050d17577cd618cc05"
+        "upstream_commit": "572c11662fb2a377c3704d21a73bd0ab1034459f"
       },
       "adaptation": {
         "environment": "Codex",
         "changes": "Preserve TSV helper, template and append-only evidence audit; use scoped Codex evidence and local delegation rules, without mandatory model-family review or external skill dependencies.",
         "upstream_files": {
-          "SKILL.md": "920a8217cbb62f92a2222fb81fc9eab17ecd554a0277e444a95a927195139bd1",
+          "SKILL.md": "ec29326ac20515f2941198205bec615320a55b21659692e19650530dbf217bde",
           "references/decision-log-template.tsv": "6779378006a2f5225e8c06deb84f1d913fb532041ebbb6e50d94600bfe3f4b76",
           "scripts/log.sh": "a65a4bc5fb7cdeadbdb7b7ff1ca4682f4d9c42420942b2977cd17b46c4ac338e"
         }
@@ -1295,16 +1295,16 @@
       "baseline": {
         "files": {
           "LICENSE": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
-          "SKILL.md": "e15d488faf85d53ae62b93a6d90b2aadf19ce436241b96dadca383480872cf88",
+          "SKILL.md": "e5eaa29673df517261a484a8873fef9f688a765c0ea91a9e3e0b15e29200c60e",
           "agents/openai.yaml": "bc9513f37b9bd936151b7898c22b2e1b6f9532f036f0caf5cb81d12e8718f982"
         },
-        "upstream_commit": "f713f14203cd6420cec13cd7c55c32d598dbab68"
+        "upstream_commit": "572c11662fb2a377c3704d21a73bd0ab1034459f"
       },
       "adaptation": {
         "environment": "Codex/macOS",
         "changes": "Use macOS and Linux-appropriate measurement tools, retain the seven measurement checks and remove external playbook dependencies.",
         "upstream_files": {
-          "SKILL.md": "ba109e96c8f6c1c391baccf19e5d11e14370df7b3f2605e1572cd565a6c0fca0"
+          "SKILL.md": "5efd79495e3eebf3b53814861330fe812458212958f8f009492e866c329161f6"
         }
       },
       "preserved_native_invocation": false
@@ -2346,7 +2346,7 @@
       "baseline": {
         "files": {
           "LICENSE": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
-          "SKILL.md": "b470ce13b58f9040892fa4c3ffee9a1a1c9419e65f81c59237e9f89b601c4481",
+          "SKILL.md": "45c092ea207e705336843dbfa1ca4fb8814a1f7f018174cd594999ab705fa2f8",
           "agents/openai.yaml": "e3d97f5f629085a336ae7399314486f9ff2ab186a23ff5b6a9903f18ce6bff84",
           "playbooks/authoring-a-skill.md": "f1ab77d669e3b910fd94b20333b570a0d4c86ea457d01d5ed8d7ed6abb378d58",
           "playbooks/autonomous-run.md": "ff003348336b2a6b18c96e0e86cc6531847f207800c473c381c1daf1ec37d5cd",
@@ -2354,7 +2354,7 @@
           "playbooks/autopilot-stack.md": "3dc6961df12a74a917571c21de482b42939b728cb4879d1852c51fd9fbabd152",
           "playbooks/babysit.md": "06fed1fa997c8899d7365fb0f21c0177084fcb8d0561841d2eca753660f63a85",
           "playbooks/bug-fix.md": "eef68686ea0128d36979c39ce88f5cd5c248eb4e58f1ca3229692b9902961170",
-          "playbooks/eval.md": "22fe1e4cecc47c5037c0ea7a6c58081ec812729f92d4fb4cab6f3ad0fc30a498",
+          "playbooks/eval.md": "808d9e6cae1796f0d4cfd1b46e3f8f3318478f135ba714a03b24551bd7ba89cd",
           "playbooks/feature.md": "beb7b527049eab12052deac8a32e6ee7f6cf26e7ebffb3c3f5d6cead1ec7df7e",
           "playbooks/hillclimb.md": "a1d71e026d648991646533539939641f33508d5a02340f5041482ddd58116216",
           "playbooks/investigation.md": "1009fdb6596a9c06cb93e224ec86bfb60226f2c603474c968a4f2c2983e96a69",
@@ -2368,23 +2368,23 @@
           "playbooks/session-pickup.md": "a4e10170471e6227d2c242b9111049731f3bb04debe055af335ba0a5f68058ac",
           "playbooks/shipping.md": "486a6211859eeacfc9a85c7a9d2632b7dddecad189a6b2551212ef274ef1d85c",
           "playbooks/trace-forensics.md": "a2d5e20b544835755407b9bdd945e2b595d2e5f826b44c438cbadf92e7efd797",
+          "playbooks/ui-implementation.md": "87fa590ef7fe391374e369193c78937963efe9c4952b6663880a036d4add3a7f",
           "playbooks/visual-parity.md": "950ca51999a6454c98eee6bcbc3d1bbe501a4e3a5d5439b6f6ddc378991b256c",
-          "playbooks/worktree-cleanup.md": "2d4d3dcc9e4ddff4770c5f2a254c7915e6bbed968861cfa0c3c45bd04f99b3a5",
+          "playbooks/worktree-cleanup.md": "5c1342ba49f3f00f96b8505d51c842dcaf90a9deafd47c468f3eb3677f3e09ba",
           "references/bugbot-triage.md": "b2d146c770d8d3593e1ef3d77b668039b8e1f78093ea1a86f1d45d7f99614309",
           "references/principles.md": "95501f168dd51ff68843cf6418324ea9515187fe49f4d76c760e33dfe92bcb9a",
-          "scripts/bootstrap.ts": "ccd2ed08fd9da9d0d942e5f2491cfc74bb92d8a08fa51755e0da1ac8de287361",
-          "scripts/bun.lock": "667d9cf7222e9aae3fa42a4be383e657784216e9df115da02227fbc5ac7bbe46",
-          "scripts/package.json": "0b7aa62edc524bf9d3f735b17f10ab7fea22797b80b7edc4a91620a570332d13",
+          "scripts/bootstrap.ts": "892190a1f434216838bcd8872d9dbef1ff2e87e256212b30deaaf0cb1d726aa4",
+          "scripts/package.json": "56599fa37456c4a78f59aadd9f853ff735fdb8914acd24aafce223c362bf3d51",
+          "scripts/pnpm-lock.yaml": "98be94ac423f250740ca461fdb8d6a2c5881c6ad9d98a7d5eac9dc3546d64ff6",
           "scripts/watch-pr/cli.ts": "89c08863089181a232be782c4b2ed90a1552f44aeecb0dcb7aac2c623620e680",
           "scripts/watch-pr/github.ts": "21724110b28c27c196e924abad42c287d6bc15b0c409f038538990272e3ceea4",
           "scripts/watch-pr/policy.ts": "2d4823aeea788acab258ec60eb52e7b9e3a23a6649850af128d6ada5c33d7778",
           "scripts/watch-pr/render.ts": "d4ec5e1235b9732163e8fb94f0d3825952bc4d4779bb922288643fdbd4621f29",
           "scripts/watch-pr/types.ts": "daa66c56220bae084c18cc6d3b0a2c66c0e72206d298e40973b44ee085ce16d2",
           "scripts/watch-pr/watch-pr": "d955603be6cc0e8b8ffcec722f635192b2261410b1f2929abea94480e47eb5d4",
-          "scripts/worktree-audit.sh": "ff61f1c71b5575997c0627825a994c96ca3db8672bf8bc1a165e36d5d900f7dc",
-          "playbooks/ui-implementation.md": "87fa590ef7fe391374e369193c78937963efe9c4952b6663880a036d4add3a7f"
+          "scripts/worktree-audit.sh": "ff61f1c71b5575997c0627825a994c96ca3db8672bf8bc1a165e36d5d900f7dc"
         },
-        "upstream_commit": "940b566aa2e4443507342e225640a2c7bc4f0377"
+        "upstream_commit": "d15665c4fc8429eb8d2a365e9f669aad5217ec65"
       },
       "adaptation": {
         "changes": "Keep pstack progress and reply formats across clients. Add UI implementation and respect configured role models."
@@ -2999,9 +2999,9 @@
       "baseline": {
         "files": {
           "LICENSE": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
-          "SKILL.md": "485222f21c8f0e2e9e9175da380cfff24eb2051027b2f1cba663d85aaf7d5b5c",
-          "agents/openai.yaml": "754c1ba24d237323b0864172e2813a9c60cdd1071f458dd6e1bfcabb58756203",
-          "references/render.md": "8cca446eb0c8f87f2ef7b97c4b149f59aacdc153134b4217c4bcde09b10ac3c4",
+          "SKILL.md": "3856bcaaac988f68b2a94d102138dabb11f68ff6bcc72dba29bff3bdb34b9ded",
+          "agents/openai.yaml": "f6a8923a3ce935cdda036735983d7e9050bb42cf9690a87f2bca2bfebe324953",
+          "references/render.md": "bc96fbf39d013fd8f580fba0a3a4edd49e939bf7e9c03f4f045cb6d13d897f84",
           "scripts/backends/cfg.ts": "aea4d8766d214e7fa08f4881f1037319655e75eb56652e1b6d5d4f13a162e3e1",
           "scripts/backends/mermaid.ts": "ce293d34ce3928d93329bd6d1a889d5722620008dae4339add79ef226c3f9b88",
           "scripts/backends/plain-text.ts": "e2bedb855eb3806ec3fe7a7bfa49baa309fb4cf0da425b5fe1e0686268ce255a",
@@ -3018,6 +3018,28 @@
           "scripts/ir.ts": "5602beca4e4ac08421cfa07e4da989f0e75439f1d136cc923226909e771dc7ff",
           "scripts/janitor.ts": "defac41e4cbfca3044c5078c544a0667f857a610c500c5ec96cb3bfaeec7120b",
           "scripts/kill.ts": "058df69d1184029e55d7e81b4fd37a6dc8557c9208979fb7032482d5ab0db448",
+          "scripts/lean/Extract.lean": "61facbc8670af16694ce8ebdf46d1952f2cc17ccb21fcbdda7bb913f638a973e",
+          "scripts/lean/backends/lemma-chart.ts": "c90c125007747336a47c49c5c07fdbb414fd77773d7f58f1d526fd92a05472e4",
+          "scripts/lean/backends/mermaid.ts": "d199fc34b2d7fe880ccccdfb19c2a27808d9cbbaf9300b5ae84034f369d70e7d",
+          "scripts/lean/backends/proof-chart.ts": "e6655614a47d6319579588899daa59ebb45806721e0d04504b26e12d276de9f3",
+          "scripts/lean/backends/report.ts": "794fc1df2b7321d6d8f3c3e3879f84b50c29fffbdc7018c91a611d7508fa05c2",
+          "scripts/lean/frontends/facts.ts": "cbeff21342242e5ed0f714e5c3c930ca3dcf40513bdf89bd1b0fa9f5eb505759",
+          "scripts/lean/frontends/view.ts": "deaaf238594b757b95ecf1632411b4b61bf6a34e78421535e839a9fe718e8260",
+          "scripts/lean/ir.ts": "98cd1b1ee803e6ff91610e630dd371330571664ae2053c64cf932b6dd84a0503",
+          "scripts/lean/passes/attribute.ts": "dbe3315db2d3dcb32998dbed0cfeec6bc5360b55dbc3e4fee4c5f12e079176ab",
+          "scripts/lean/passes/blocks.ts": "109a3e45ee6f27f986e55ac327a47939615c67b55f8ee4ff9ab7850b58ebfe99",
+          "scripts/lean/passes/budget.ts": "49869391e08720abb1e75e5dc8ebf1fe83ed83f80d8810d8b6628d10f27cfae9",
+          "scripts/lean/passes/check.ts": "89cae883e2e5592abfff145ad1286c12953d7a5476eb68da747c7fc4d7fc0ace",
+          "scripts/lean/passes/contract.ts": "f5ff285e501409e3e7f9b2e36d6ff275e2e2bc2b9f856a9367adf684e0c27911",
+          "scripts/lean/passes/fold.ts": "02ad1e9839a7b8cd531311ff4354a63b47537682d9ab142aa010bcc4579ca907",
+          "scripts/lean/passes/inline.ts": "bbf380d3d6808c8cb728c4f42cfbd8418514903f656916d8ad7a2f01d53d6ba0",
+          "scripts/lean/passes/mark.ts": "4516f74b77b0881d1c835daa1d963d8524d270e38c00da0741479d9b0e991a45",
+          "scripts/lean/passes/reduce.ts": "ad0c7405e9362ddc32d609fcefbc290270046bcf693f022ab9e419221de16151",
+          "scripts/lean/passes/trust.ts": "ca1796c6b94d6ab25025d0b27ea4944973ec24ad4a594fb80a20e507097d848c",
+          "scripts/lean/passes/view-lemmas.ts": "c119f8fcc76dfcf8e0fae348abd44772dd37fdbab710d86725b6eec9a49310f8",
+          "scripts/lean/pipeline.ts": "d52436adf46a06c01d14e587a5ef1b2067647927415f82726fb4e6ad44791a2e",
+          "scripts/lean/run.ts": "ae42db5267daf109f64c73908bcec379908582862091a34273324303cf148257",
+          "scripts/lean/toolchain.ts": "765eb8738cd597b8b07618d121677e96729ccfdb7b9b8e182f0caacfc9add65d",
           "scripts/package.json": "34bfac73ce44019ac906498e4bd14d27f76ca8c8465c1a2b05c7c0cb4d95e8c7",
           "scripts/passes/annotate.ts": "dc8eeee09c3a9a0c060f32fb1d554e01bd80e5265751cdeb041ef3e19561b92a",
           "scripts/passes/label.ts": "b5ef402369c5e7846be1fd39165e95cbfe715fc36eb9331a0401b26523c539c9",
@@ -3030,11 +3052,11 @@
           "scripts/pipeline.ts": "8aa8d9295ab6762f7f2ffae91a0aee98b1a1314747c875edba4598fdab8ed543",
           "scripts/run.ts": "667e233c3b5e84b47ab93b8c1857eb290b1b1b5fad3d60cfa7527847808405b2",
           "scripts/statechart": "aeffb7077850fd4c225e3d18049ca6ed7b988cf48e88cd8463526a7feaa74d13",
-          "scripts/statechart.ts": "5d5feff7d78204c828a8e30d531d23419234a81a7149dc3e48efb08dd770d6c1",
+          "scripts/statechart.ts": "52c00116bfb1a956882f00923c14c88c560a0fb6989953da746447cae25649a6",
           "scripts/tsconfig.json": "6bb2af53f7b251328e6117cd4fb761468dc4d4b96085d31a19304ccb73c32cc1",
-          "scripts/worker.ts": "1f18ed5ef806982e05e8a40fc217e88257700b28b63cb4acbd647872f85f782b"
+          "scripts/worker.ts": "9a2ef071a41d68a93d67b4723558307d09bfbf9ff7c17591d5d797710a589f58"
         },
-        "upstream_commit": "b1fbf4b60ac6813b4583ccc356850dafcf492665"
+        "upstream_commit": "572c11662fb2a377c3704d21a73bd0ab1034459f"
       }
     },
     {

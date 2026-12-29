@@ -81,6 +81,13 @@ Read the leaf skill in full for any principle you apply. Each entry names when i
 
 ## Harness
 
+按客户端实际提供的工具解释 Cursor 指令。以下对应关系只用于查找工具，不改变角色、权限或模型配置。
+
+- `Task` 对应当前客户端的子代理工具，例如 Codex 的 `spawn_agent`、Claude Code 的 `Agent`。未获委派授权时由主 Agent 处理，并说明哪些独立复核未执行。
+- `AskQuestion` 对应客户端的选项提问工具。没有该工具时，在对话中列出选项。
+- `create-skill` 可用已安装的 `skill-creator` 替代。按当前客户端列出的路径读取技能，不假定存在 Cursor 的目录。
+- 评估只查当前工作区内本次任务的会话记录。无法确认候选者读过哪些文件时，标明未验证。
+
 通过当前客户端提供的工具实现 playbook 的步骤。Cursor 的子 Agent、模型、`/loop` 和控制工具名称按实际可用能力对应。状态跟进可用当前会话的等待与检查工具。只读取当前项目的工作记录，缺少可用的验证入口时说明实际验证边界。文中 `poteto-mode` 指本技能。某个同名 Skill 在当前客户端不可用时，优先使用当前已安装的等价 Skill 或工具完成其对应步骤。
 
 保留原 Playbook 的步骤顺序、任务列表和 Reply 结构。使用当前客户端对应的任务管理工具展示进度；没有此工具时在回复中按原步骤展示。模型以当前角色配置为准；Playbook 中的默认模型名称不覆盖已配置的角色模型。

@@ -64,7 +64,7 @@ Correct the log, not the story. The audit never edits or removes a row, even an 
 
 ## Cross-model review of the trail
 
-Use an independent reviewer when the user requests one or when the risk and local delegation rules justify it. First read any applicable delegation instructions; use only tools and models exposed by the current Codex session. Inherit the current model unless an explicit authorized override applies. Give the reviewer the scoped log and available evidence, with missing context identified. If independent review is unavailable or not warranted, perform a lead audit and label it as self-review. A different model family is optional; never claim cross-model review without one. Review these points:
+Use an independent reviewer when the user requests one or when the risk and local delegation rules justify it. First read any applicable delegation instructions; use only tools and models exposed by the current Codex session. Inherit the current model unless an explicit authorized override applies. Give the reviewer the scoped log and available evidence, with missing context identified. If independent review is unavailable or not warranted, perform a lead audit and label it as self-review. When an authorized choice exists, prefer a reviewer from a different vendor. Report a cross-vendor review only when both vendors are known and differ. Review these points:
 
 - Decisions logged with weak or absent evidence.
 - Verification steps skipped or claimed without proof in the transcript.
