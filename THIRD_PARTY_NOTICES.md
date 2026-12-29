@@ -42,8 +42,9 @@
 | research | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/research) | MIT | 调整 description |
 | why | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/why) | MIT | 已修改 |
 | ego-browser | [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite/tree/main/skills/ego-browser) | MIT | 已修改 |
+| archify | [tt-a1i/archify](https://github.com/tt-a1i/archify/tree/main/archify) | Apache-2.0 | 已修改 |
 | engram-memory | [Gentleman-Programming/engram](https://github.com/Gentleman-Programming/engram/tree/main/plugin/codex/skills/memory) | MIT | 仅附加 agents/openai.yaml |
-| hatch-pet | [openai/skills](https://github.com/openai/skills/tree/main/skills/.curated/hatch-pet) | Apache-2.0 | 仅附加 agents/openai.yaml |
+| find-skills | [vercel-labs/skills](https://github.com/vercel-labs/skills/tree/main/skills/find-skills) | MIT | 已修改 |
 | i-have-adhd | [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd/tree/main/skills/i-have-adhd) | MIT | 仅附加 agents/openai.yaml |
 | typesafe-ai | [typesafe-ai/skills](https://github.com/typesafe-ai/skills) | MIT | 已修改 |
 | automate-me | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/automate-me) | MIT | 已修改 |

@@ -1,5 +1,6 @@
 {
   "name": "@cursor-skill/poteto-mode-tools",
+  "packageManager": "pnpm@10.28.0",
   "private": true,
   "type": "module",
   "scripts": {

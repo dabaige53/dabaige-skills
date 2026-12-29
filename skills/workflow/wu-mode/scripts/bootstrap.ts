@@ -18,7 +18,7 @@ function currentInstallKey(): string {
   return createHash("sha256")
     .update(readFileSync(join(scriptsDirectory, "package.json")))
     .update("\0")
-    .update(readFileSync(join(scriptsDirectory, "bun.lock")))
+    .update(readFileSync(join(scriptsDirectory, "pnpm-lock.yaml")))
     .digest("hex");
 }
 
@@ -33,19 +33,19 @@ export function ensureDependenciesInstalled(): void {
   }
 
   const result = Bun.spawnSync(
-    [process.execPath, "install", "--frozen-lockfile"],
+    ["pnpm", "install", "--frozen-lockfile"],
     { cwd: scriptsDirectory }
   );
   if (result.exitCode !== 0) {
     process.stdout.write(result.stdout);
     process.stderr.write(result.stderr);
     throw new Error(
-      `bun install --frozen-lockfile exited with status ${result.exitCode}`
+      `pnpm install --frozen-lockfile exited with status ${result.exitCode}`
     );
   }
   if (!existsSync(commanderPackagePath)) {
     throw new Error(
-      "bun install --frozen-lockfile completed without installing commander"
+      "pnpm install --frozen-lockfile completed without installing commander"
     );
   }
 

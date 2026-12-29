@@ -1,17 +1,17 @@
 ---
 name: 1password-project-secrets
-description: 为已使用 1Password 管理本机凭据的项目配置运行入口或排查认证失败，也用于用户明确要求配置或迁移到 1Password 的任务。
+description: 用户明确要求为项目接入或迁移到本机 1Password，或已确认项目的本机 1Password 凭据加载失败时，可参考此 skill。
 ---
 
 # 项目凭据与运行
 
-## 授权优先级
+## 适用范围
 
-先确认当前任务的授权范围和项目已有的认证方式，再按以下顺序选择入口。任一入口能完成当前操作，就直接使用。
+先按项目规则确认原运行入口和本次操作所用的认证。项目已有密钥或已配置认证时，沿用项目约定的配置来源、加载方式和原命令。连接器托管的认证沿用连接器流程。遇到缺值或认证失败时，在现有方式内排查。
 
-1. **产品插件或连接器**。核对已连接的账号、权限和操作能力。未连接且需要该入口时，优先使用产品提供的连接流程。
-2. **项目现有认证**。插件或连接器覆盖不了当前操作，或本地进程仍需凭据时，沿用项目已配置的认证方式和原运行入口。
-3. **本机 1Password Service Account**。项目已采用本机 1Password 管理所需凭据，或用户明确要求配置或迁移到该方式时，才使用本机入口。认证失败时，按当前权限排查。扩权、改用 1Password 桌面授权或其他认证方式、迁移凭据均需用户授权。
+仅在用户明确要求配置或迁移到本机 1Password，或确认当前任务需要配置、修复已启用的 1Password 入口时，继续以下流程。普通运行、部署和测试直接使用项目入口。发现已有密钥时，只有在用户要求盘点或迁移的范围内才检查迁移事项。
+
+使用本机 1Password Service Account 和仓库外私有入口。按当前权限排查。扩权、切换认证方式或迁移凭据须有用户授权。
 
 ## 通过 1Password 运行项目
 
@@ -27,9 +27,8 @@ description: 为已使用 1Password 管理本机凭据的项目配置运行入�
 
 ## 按需读取
 
-- 涉及插件或连接器的凭据管理：[连接器托管凭据](references/connector-auth.md)。
 - 已确认使用本机 1Password，需检查入口、项目映射或认证：[本机认证与映射](references/service-account.md)。
-- 发现待迁移凭据或用户要求盘点、迁移：[检查与迁移](references/audit-migration.md)。
+- 用户要求盘点或迁移到本机 1Password：[检查与迁移](references/audit-migration.md)。
 - 迁移涉及固定配置文件、容器或引用模板：[配置消费方式](references/migration-patterns.md)。
 - 用户明确要求 Environment 或挂载：[Environment 配置](references/environments.md)。
 

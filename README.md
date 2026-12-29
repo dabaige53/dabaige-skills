@@ -25,7 +25,7 @@ ln -s "$PWD/dabaige-skills/skills/workflow/project-maintenance" ~/.claude/skills
 | [value-cleaner](skills/development/value-cleaner) | Use when users want to remove low-value logic, redundant checks, filler, or me… |
 | [workspace-cleanup](skills/development/workspace-cleanup) | 清理项目缓存、临时文件、旧构建与运行结果、过期日志和备份、废弃工作目录及多端重复副本，回收空间。 |
 | [getnote](skills/research/getnote) | 管理得到笔记。 |
-| [1password-project-secrets](skills/tools/1password-project-secrets) | 为已使用 1Password 管理本机凭据的项目配置运行入口或排查认证失败，也用于用户明确要求配置或迁移到 1Password 的任务。 |
+| [1password-project-secrets](skills/tools/1password-project-secrets) | 用户明确要求为项目接入或迁移到本机 1Password，或已确认项目的本机 1Password 凭据加载失败时，可参考此 skill。 |
 | [linear-task-submission](skills/workflow/linear-task-submission) | Manage Linear issues and projects. |
 | [loop-agent](skills/workflow/loop-agent) | 治理 AI 定时与长任务：澄清需求、设计与构建工作流、验证环境和结果、诊断阻塞与成本、报告任务依赖及执行路线。 |
 | [oasis-dita](skills/workflow/oasis-dita) | 按 OASIS DITA 风格输出 |
@@ -34,7 +34,7 @@ ln -s "$PWD/dabaige-skills/skills/workflow/project-maintenance" ~/.claude/skills
 | [think-hard](skills/workflow/think-hard) | Use $think-hard for independent reasoning and alternative solutions. |
 | [todoist-task-writing](skills/workflow/todoist-task-writing) | 规范 Todoist 个人待办及 AI 自动化异常的创建、更新、去重、简洁描述、复杂子任务、人工决策与回读。 |
 
-## 收录的第三方 Skills（86）
+## 收录的第三方 Skills（89）
 
 保留上游许可证，部分有本地修改，详见 [第三方声明](THIRD_PARTY_NOTICES.md)。
 
@@ -78,8 +78,9 @@ ln -s "$PWD/dabaige-skills/skills/workflow/project-maintenance" ~/.claude/skills
 | [research](skills/research/research) | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/research) | MIT |
 | [why](skills/research/why) | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/why) | MIT |
 | [ego-browser](skills/tools/ego-browser) | [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite/tree/main/skills/ego-browser) | MIT |
+| [archify](skills/tools/archify) | [tt-a1i/archify](https://github.com/tt-a1i/archify/tree/main/archify) | Apache-2.0 |
 | [engram-memory](skills/tools/engram-memory) | [Gentleman-Programming/engram](https://github.com/Gentleman-Programming/engram/tree/main/plugin/codex/skills/memory) | MIT |
-| [hatch-pet](skills/tools/hatch-pet) | [openai/skills](https://github.com/openai/skills/tree/main/skills/.curated/hatch-pet) | Apache-2.0 |
+| [find-skills](skills/tools/find-skills) | [vercel-labs/skills](https://github.com/vercel-labs/skills/tree/main/skills/find-skills) | MIT |
 | [i-have-adhd](skills/tools/i-have-adhd) | [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd/tree/main/skills/i-have-adhd) | MIT |
 | [typesafe-ai](skills/tools/typesafe-ai) | [typesafe-ai/skills](https://github.com/typesafe-ai/skills) | MIT |
 | [automate-me](skills/workflow/automate-me) | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack/skills/automate-me) | MIT |
