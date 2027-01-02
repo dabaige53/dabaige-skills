@@ -858,12 +858,12 @@
           "rules/ui-sdk.md": "acc2bf0736365ae8fed880d1113efbd99ee40c0992124054405f3e29b17f51df",
           "scripts/showcase-coverage.mjs": "fb593e0806414d23b51354a46881f0b2873afc226bda0926a22f83cbd60af2fa"
         },
-        "upstream_commit": "00d00f6a6c64c5854dcfa5be1351d9f00c57383c"
+        "upstream_commit": "9e3d25c63d68a5ea920675164d574a1a7b495029"
       },
       "preserved_native_invocation": false,
       "last_result": {
         "status": "repository_synced",
-        "upstream_commit": "00d00f6a6c64c5854dcfa5be1351d9f00c57383c",
+        "upstream_commit": "9e3d25c63d68a5ea920675164d574a1a7b495029",
         "installation_verified": false
       }
     },
@@ -946,12 +946,12 @@
           "SKILL.md": "7586c2fa8343e3b0a11a500d8cb0a6e65fecf02af557e906217b01a718ea15af",
           "agents/openai.yaml": "bc623fb4f04969dbdff0c1557f6e1c2ceb49ac9cf0baa5f013441bdfca3da14f"
         },
-        "upstream_commit": "b6ed4af184d0590b3cf94fe730f61117d0018c02"
+        "upstream_commit": "baaa2e305e00d1b11e5bb3740fbea7b41a132157"
       },
       "preserved_native_invocation": false,
       "last_result": {
         "status": "repository_synced",
-        "upstream_commit": "b6ed4af184d0590b3cf94fe730f61117d0018c02",
+        "upstream_commit": "baaa2e305e00d1b11e5bb3740fbea7b41a132157",
         "installation_verified": false
       }
     },
@@ -1471,7 +1471,7 @@
       "baseline": {
         "files": {
           "LICENSE": "02bb8c3b4e70190e3986c0404ad2fd8d639b4f534252d82379cc1b502b6d1812",
-          "SKILL.md": "ed1eb44a9d0564d77512361378d0d61f906066f7f5f81dba8ce7d9a8e70b070f",
+          "SKILL.md": "1345162b586a8c61a8dd99823440d92f57c5a75b817c4d9b20e4335a86494408",
           "agents/impeccable_asset_producer.toml": "4dbdb0cfdc2466961da6b22d200f3ec7bf8bb47c27448a2e6e3c03cdbf589831",
           "agents/impeccable_documenter.toml": "4df1e09feae14414edb13c7c49b19b11861dbacba16426e93a828f700dfbada5",
           "agents/impeccable_finish_reviewer.toml": "0688c1c01766347d67037553d613076648dadca36e7b523f52e45fb260ace8a8",
@@ -1527,26 +1527,26 @@
           "reference/shape.md": "e037e5165c316255fde107dadfbdd34aaf9064941c751a066bf57014d48e2317",
           "reference/typeset.md": "e92e6b687dea48ee4b9e7456cd96d10828a79bae98ed0c31a2483cb3b7ce5ae1",
           "reference/visualize.md": "953a7c69e893d161b88789480bd21d33b583a3adfd71c7f6bdc387e78baad3ff",
-          "scripts/VERSION": "ccb09fa5c8658c6e6fdfef90e7baea1ca7a38c53d0e83c1da4666c4ad51a06ea",
+          "scripts/VERSION": "286efde49a317bfa3895b15a1e782bc090c5ba40f71ca0f9c6eaae470d1dfb68",
           "scripts/command-metadata.json": "c6dcbeed7f13152205ca022c8f24d08683770835083f0a7325261c1c2d5f215c",
           "scripts/data/font-index-failures.json": "835f19a0a3812f3652dd6979a2ce5597f654fd01f26e1b420b92d5f42b997ce4",
           "scripts/data/font-index.json": "47edbdfaf27073c47033d1ac7dfee881be49e2dcbda7671d1157300481dde6da",
-          "scripts/engine-checksums.txt": "556cef9269e1a2d312bc0479e95e423cc069735a252903dca315746ed6057869",
-          "scripts/impeccable": "302b7d6ffccfc3255d55edf2de7244d396432b7fec4f372fd30eb1fa22c7b613",
-          "scripts/impeccable.cmd": "de93d9a23346f4bdfdda7f9fe553981895b2d28957d3cb124718c57fc0850861",
+          "scripts/engine-checksums.txt": "ea23742c09c576ba91a0245ac2b3ae1697d31c9dec8d52c455fd6251334cb41c",
+          "scripts/impeccable": "c99beb986e627482b694c54dc70fc7312043d72ba57f9df10019b8c2e98c8981",
+          "scripts/impeccable.cmd": "e0c0fb02815c89795e3aa1d253387e669660b7c38a13ef48c88f62b4b0401019",
           "scripts/live-browser-dom.js": "4b379aff87ce0f485008a2b6a0dc711d00a869f5cf0ec2459279d6364fbf0c9e",
           "scripts/live-browser-ignores.js": "ba8905ab865fde5162e34fc17eb80eba26cc990b319b14a6eed6ca89fd491897",
           "scripts/live-browser-session.js": "e042339a54d4521fc47555b602013ed5b51410ec9d7d8878d99a526f5f237f68",
           "scripts/live-browser.js": "80edce2a2d4789c9f24e4bdd13c68b939ce436c997259f87a1abc61ffaa82013",
           "scripts/modern-screenshot.umd.js": "bb36665889124a0b6e15f16045265737449c3bdcf2712cdb08af3cfa01563e2b"
         },
-        "upstream_commit": "e61499416c2ba80859b505233b423997b538ab8e"
+        "upstream_commit": "a4c486206b5f17c7aab885bc314046352c62877a"
       },
       "preserved_implicit_invocation": false,
       "preserved_native_invocation": false,
       "last_result": {
         "status": "repository_synced",
-        "upstream_commit": "e61499416c2ba80859b505233b423997b538ab8e",
+        "upstream_commit": "a4c486206b5f17c7aab885bc314046352c62877a",
         "installation_verified": false
       }
     },
@@ -4373,11 +4373,11 @@
           "story/svg-bake.mjs": "3436c4ed4a113c65acb2802fc06e099e872502ea0fb8f023abc78d08721cb685",
           "story/tool.mjs": "f76ecf2fcd393778e592b21825aa7fa347796ed9053a0ad72b1c36acdaba6307"
         },
-        "upstream_commit": "cbda75c83a56e32508554ddb94c5a7cc2c7c6a77"
+        "upstream_commit": "faace4a9443c8550326b4b101224db7cfcfc6c0c"
       },
       "last_result": {
         "status": "repository_synced",
-        "upstream_commit": "cbda75c83a56e32508554ddb94c5a7cc2c7c6a77",
+        "upstream_commit": "faace4a9443c8550326b4b101224db7cfcfc6c0c",
         "installation_verified": false
       }
     },
